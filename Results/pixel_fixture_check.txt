@@ -1,0 +1,15 @@
+PASS pass454 expected 4.5422 got 4.5422
+PASS fail448 expected 4.4781 got 4.4781
+PASS small expected 4.5422 got 4.5422
+PASS oklch expected 1.4724 got 1.4724
+PASS opacity expected 3.9494 got 4.0041
+PASS alpha expected 3.9494 got 4.0041
+PASS layers expected 3.9494 got 3.9494
+PASS image expected 3.9494 got 3.9494
+PASS cliptext expected 4.4781 got 4.4781
+PASS child expected 4.4781 got 4.4781
+PASS placeholder expected 4.4781 got 4.4781
+PASS below expected 4.4781 got 4.4781
+PASS cover expected no visible glyph pixel got no visible glyph pixel
+PASS zero expected no visible glyph pixel got no visible glyph pixel
+PASS wrapper expected no text of its own got no text of its own

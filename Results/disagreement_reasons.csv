@@ -1,0 +1,51 @@
+colours,failed_by,other,other_says,elements,share
+as shipped,axe,hcs,no contrast result,14521,0.6158184902459711
+as shipped,axe,hcs,fails it,6884,0.2919423240033927
+as shipped,axe,hcs,needs review: transparent colour,1731,0.07340966921119593
+as shipped,axe,hcs,needs review: positioned element,432,0.0183206106870229
+as shipped,axe,hcs,needs review: background image or gradient,12,0.0005089058524173028
+as shipped,axe,ibm,no contrast result,14478,0.6139949109414758
+as shipped,axe,ibm,fails it,7988,0.33876166242578454
+as shipped,axe,ibm,needs review,943,0.03999151823579304
+as shipped,axe,ibm,passes it,171,0.007251908396946565
+as shipped,hcs,axe,fails it,6884,0.6041246160596753
+as shipped,hcs,axe,no contrast result,3249,0.28512505484861783
+as shipped,hcs,axe,needs review,1252,0.10987275120666959
+as shipped,hcs,axe,passes it,10,0.0008775778850372971
+as shipped,hcs,ibm,fails it,6975,0.6121105748135147
+as shipped,hcs,ibm,needs review,2664,0.23378674857393594
+as shipped,hcs,ibm,no contrast result,1747,0.15331285651601578
+as shipped,hcs,ibm,passes it,9,0.0007898200965335674
+as shipped,ibm,axe,fails it,7988,0.7193156235929762
+as shipped,ibm,axe,needs review,1818,0.16371004052228727
+as shipped,ibm,axe,no contrast result,903,0.08131472309770374
+as shipped,ibm,axe,passes it,396,0.03565961278703287
+as shipped,ibm,hcs,fails it,6975,0.6280954524988743
+as shipped,ibm,hcs,no contrast result,1801,0.16217919855920757
+as shipped,ibm,hcs,needs review: transparent colour,1741,0.15677622692480864
+as shipped,ibm,hcs,needs review: positioned element,588,0.05294912201710941
+as rgb,axe,hcs,fails it,13862,0.587124099957645
+as rgb,axe,hcs,needs review: transparent colour,8899,0.3769165607793308
+as rgb,axe,hcs,no contrast result,534,0.022617534942820837
+as rgb,axe,hcs,needs review: positioned element,309,0.013087674714104193
+as rgb,axe,hcs,needs review: background image or gradient,6,0.00025412960609911054
+as rgb,axe,ibm,fails it,20364,0.8625158831003812
+as rgb,axe,ibm,needs review,1639,0.06941973739940703
+as rgb,axe,ibm,no contrast result,1498,0.06344769165607793
+as rgb,axe,ibm,passes it,109,0.004616687844133841
+as rgb,hcs,axe,fails it,13862,0.6497000374953131
+as rgb,hcs,axe,no contrast result,5154,0.24156355455568054
+as rgb,hcs,axe,needs review,2308,0.1081739782527184
+as rgb,hcs,axe,passes it,12,0.0005624296962879641
+as rgb,hcs,ibm,fails it,13681,0.6412167229096363
+as rgb,hcs,ibm,needs review,4477,0.2098331458567679
+as rgb,hcs,ibm,no contrast result,3173,0.14871578552680914
+as rgb,hcs,ibm,passes it,5,0.00023434570678665167
+as rgb,ibm,axe,fails it,20364,0.7548092961192038
+as rgb,ibm,axe,needs review,4640,0.17198561844397495
+as rgb,ibm,axe,no contrast result,1946,0.07213017532154639
+as rgb,ibm,axe,passes it,29,0.0010749101152748434
+as rgb,ibm,hcs,fails it,13681,0.5070981133474184
+as rgb,ibm,hcs,needs review: transparent colour,12008,0.4450869194558731
+as rgb,ibm,hcs,needs review: positioned element,681,0.02524185477593684
+as rgb,ibm,hcs,no contrast result,609,0.022573112420771712

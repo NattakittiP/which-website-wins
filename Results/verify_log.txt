@@ -1,0 +1,18 @@
+PASS repeat of the same protocol 0 0 820
+PASS engine: axe to IBM 180 180 820
+PASS engine: axe to HTMLCS 150 150 820
+PASS viewport: 1280 to 390 px 34 34 820
+PASS score: count to density 97 97 820
+PASS state: load to scrolled 29 29 820
+PASS axe vs ibm: native rules 175 175 820
+PASS axe vs ibm: shared checks 113 113 820
+PASS axe vs ibm: shared, colours as rgb 82 82 820
+PASS axe vs hcs: native rules 139 139 820
+PASS axe vs hcs: shared checks 120 120 820
+PASS axe vs hcs: shared, colours as rgb 106 106 820
+PASS ibm vs hcs: native rules 159 159 820
+PASS ibm vs hcs: shared checks 64 64 820
+PASS ibm vs hcs: shared, colours as rgb 143 143 820
+repeat loads, (engine, identical counts per rule, same engine order): sites {('axe', False, False): 71, ('axe', False, True): 29, ('axe', True, False): 1029, ('axe', True, True): 511, ('hcs', False, False): 9, ('hcs', False, True): 3, ('hcs', True, False): 1091, ('hcs', True, True): 537, ('ibm', False, False): 26, ('ibm', False, True): 15, ('ibm', True, False): 1074, ('ibm', True, True): 525}
+axe contrast rows changed by the rgb rewrite: sites 195 of 1640
+tries {1: 5241} chrome {'158.0.8127.110'}

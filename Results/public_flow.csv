@@ -1,0 +1,15 @@
+outcome,places
+"usable, too few colours outside rgb()",960
+refuses automated visits,338
+no answer,336
+too little text,119
+part R,50
+part M,50
+excluded by robots.txt,43
+answers with an error,43
+adult site,30
+robots.txt cannot be read,26
+parked or empty domain,13
+same site as an earlier page,10
+"loaded, but not measured",3
+no HTML page,1

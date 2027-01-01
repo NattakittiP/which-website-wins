@@ -1,0 +1,6 @@
+apca-w3.js sha256 7980633564cc5749aad608f163ad1a015af57f573729af2ea081034458ab79fe
+pairs 20004, largest absolute difference in Lc 4.26e-14
+text (136, 136, 136) on (255, 255, 255): library 63.0565, ours 63.0565
+text (255, 255, 255) on (136, 136, 136): library -68.5415, ours -68.5415
+text (0, 0, 0) on (170, 170, 170): library 58.1463, ours 58.1463
+text (170, 170, 170) on (0, 0, 0): library -56.2411, ours -56.2411

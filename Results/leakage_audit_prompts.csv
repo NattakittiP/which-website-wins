@@ -1,0 +1,16 @@
+check,n,of,note
+battles in main and held-out,0,,
+pilot battles in main,0,,
+pilot battles in held-out,0,,
+"new-prompt held-out battles that share the prompt, without case and punctuation, with a main battle",3,1847,
+"new-prompt held-out battles that share the prompt, without case and punctuation, with a pilot battle",4,1847,
+"main battles that share the prompt, without case and punctuation, with a pilot battle",7,853,
+new-prompt held-out battles that share the user session with a main battle,1,1847,
+new-prompt held-out battles that share the user session with a pilot battle,0,1847,
+main battles that share the user session with a pilot battle,2,853,
+new-prompt held-out battles with a main prompt of overlap at least 0.9,44,1847,"Jaccard, three-word sequences"
+new-prompt held-out battles with a main prompt of overlap at least 0.8,210,1847,"Jaccard, three-word sequences"
+new-prompt held-out battles with a main prompt of overlap at least 0.5,354,1847,"Jaccard, three-word sequences"
+held-out battles with 0 models of the main sample,535,2040,
+held-out battles with 1 models of the main sample,1505,2040,
+held-out battles with 2 models of the main sample,0,2040,

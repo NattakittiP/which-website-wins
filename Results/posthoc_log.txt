@@ -1,0 +1,36 @@
+                         model  share_nonrgb  axe_scroll  ibm_seen  hcs_seen
+14   gpt-5.6-luna-xhigh-webdev      0.031419        2022  0.950333  0.969158
+16  gpt-5.6-terra-xhigh-webdev      0.082018         486  0.838235  0.842857
+15    gpt-5.6-sol-xhigh-webdev      0.177781        1011  0.661822  0.706462
+22                  minimax-m3      0.469241         642  0.532725  0.752244
+21            mimo-v2.5-webdev      0.507125         475  0.128806  0.135514
+0        claude-fable-5-webdev      0.535521         779  0.396104  0.425384
+2       claude-opus-4-7-webdev      0.564143         642  0.597868  0.747698
+18              inkling-webdev      0.571197        1142  0.663853  0.938517
+11         gpt-5.5-high-webdev      0.573521         671  0.705302  0.868167
+19              kimi-k2.7-code      0.576026        1849  0.442180  0.765604
+1              claude-opus-4-6      0.653724        1107  0.423510  0.583878
+3    claude-opus-5-high-webdev      0.662322         918  0.292643  0.583607
+20        mimo-v2.5-pro-webdev      0.669216         857  0.508431  0.359191
+4            claude-sonnet-4-6      0.699343         942  0.235398  0.276978
+17             grok-4.3-webdev      0.700033         872  0.281443  0.233728
+23    qwen3.5-397b-a17b-webdev      0.724235         370  0.245989  0.263456
+13        gpt-5.5-xhigh-webdev      0.727352         392  0.417769  0.506925
+12              gpt-5.5-webdev      0.770601         597  0.383495  0.402151
+6       gemini-3.1-pro-preview      0.781840        2496  0.159149  0.280619
+9             gemini-3.6-flash      0.784162         878  0.302463  0.293967
+10           gpt-5.4-mini-high      0.785024         386  0.413902  0.682432
+5       claude-sonnet-5-webdev      0.807851         769  0.178628  0.057971
+7             gemini-3.5-flash      0.881081        2347  0.146212  0.105866
+8      gemini-3.5-flash-medium      0.933433         930  0.060353  0.094286
+spearman share vs seen SignificanceResult(statistic=np.float64(-0.7034782608695651), pvalue=np.float64(0.00012558146221205643)) SignificanceResult(statistic=np.float64(-0.6947826086956521), pvalue=np.float64(0.00016488547980470362))
+[(('rgb', 'hcs', 'F'), 13862), (('rgb', 'hcs', 'P'), 12), (('rgb', 'hcs', 'U'), 2308), (('rgb', 'hcs', 'none'), 5154), (('rgb', 'ibm', 'F'), 20364), (('rgb', 'ibm', 'P'), 29), (('rgb', 'ibm', 'U'), 4640), (('rgb', 'ibm', 'none'), 1946), (('scroll', 'hcs', 'F'), 6884), (('scroll', 'hcs', 'P'), 10), (('scroll', 'hcs', 'U'), 1252), (('scroll', 'hcs', 'none'), 3249), (('scroll', 'ibm', 'F'), 7988), (('scroll', 'ibm', 'P'), 396), (('scroll', 'ibm', 'U'), 1818), (('scroll', 'ibm', 'none'), 903)]
+[(('rgb', 'axe F'), 23610), (('rgb', 'axe F', 'hcs silent'), 309), (('rgb', 'axe F', 'ibm silent'), 1498), (('rgb', 'axe P'), 100502), (('rgb', 'axe P', 'hcs silent'), 30272), (('rgb', 'axe P', 'ibm silent'), 11231), (('rgb', 'axe U'), 68442), (('rgb', 'axe U', 'hcs silent'), 5173), (('rgb', 'axe U', 'ibm silent'), 11846), (('scroll', 'axe F'), 23580), (('scroll', 'axe F', 'hcs silent'), 14463), (('scroll', 'axe F', 'ibm silent'), 14478), (('scroll', 'axe P'), 100452), (('scroll', 'axe P', 'hcs silent'), 91970), (('scroll', 'axe P', 'ibm silent'), 65123), (('scroll', 'axe U'), 68462), (('scroll', 'axe U', 'hcs silent'), 31753), (('scroll', 'axe U', 'ibm silent'), 42559)]
+axe to IBM without requiring HTML_CodeSniffer: 830 181 0.21807228915662652
+  margin  battles  reversed_ibm      rate
+0    1-1       83            25  0.301205
+1    2-4      142            52  0.366197
+2    5-9      129            34  0.263566
+3  10-19      134            31  0.231343
+4    20+      191            38  0.198953
+one battle per prompt: 777 0.22265122265122264

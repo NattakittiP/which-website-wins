@@ -1,0 +1,309 @@
+extra_rule,notation,notation_in,true_outcome,axe,ibm,hcs,alfa,qualweb
+"no extra rule","named or hex",text,F,F,F,F,F,F
+"no extra rule","named or hex",text,P,P,P,none,P,P
+"no extra rule","named or hex",background,F,F,F,F,F,F
+"no extra rule","named or hex",background,P,P,P,none,P,P
+"no extra rule","hsl()",text,F,F,F,F,F,F
+"no extra rule","hsl()",text,P,P,P,none,P,P
+"no extra rule","hsl()",background,F,F,F,F,F,F
+"no extra rule","hsl()",background,P,P,P,none,P,P
+"no extra rule","hwb()",text,F,F,F,F,F,F
+"no extra rule","hwb()",text,P,P,P,none,P,P
+"no extra rule","hwb()",background,F,F,F,F,F,F
+"no extra rule","hwb()",background,P,P,P,none,P,P
+"no extra rule","rgb(), alpha 0.99",text,F,F,F,none,F,F
+"no extra rule","rgb(), alpha 0.99",text,P,P,P,none,P,P
+"no extra rule","rgb(), alpha 0.99",background,F,F,F,none,F,F
+"no extra rule","rgb(), alpha 0.99",background,P,P,P,none,P,P
+"no extra rule","oklch()",text,F,F,none,none,F,F
+"no extra rule","oklch()",text,P,P,none,none,P,P
+"no extra rule","oklch()",background,F,F,P,none,F,F
+"no extra rule","oklch()",background,P,P,F,none,P,P
+"no extra rule","oklab()",text,F,F,none,none,F,F
+"no extra rule","oklab()",text,P,P,none,none,P,P
+"no extra rule","oklab()",background,F,F,P,none,F,F
+"no extra rule","oklab()",background,P,P,F,none,P,P
+"no extra rule","lch()",text,F,F,none,none,F,F
+"no extra rule","lch()",text,P,P,none,none,P,P
+"no extra rule","lch()",background,F,F,P,none,F,F
+"no extra rule","lch()",background,P,P,F,none,P,P
+"no extra rule","lab()",text,F,F,none,none,F,F
+"no extra rule","lab()",text,P,P,none,none,P,P
+"no extra rule","lab()",background,F,F,P,none,F,F
+"no extra rule","lab()",background,P,P,F,none,P,P
+"no extra rule","color(srgb)",text,F,F,none,none,F,F
+"no extra rule","color(srgb)",text,P,P,none,none,P,P
+"no extra rule","color(srgb)",background,F,F,P,none,F,F
+"no extra rule","color(srgb)",background,P,P,F,none,P,P
+"no extra rule","color-mix(in srgb)",text,F,F,none,none,F,F
+"no extra rule","color-mix(in srgb)",text,P,P,none,none,P,P
+"no extra rule","color-mix(in srgb)",background,F,F,P,none,F,F
+"no extra rule","color-mix(in srgb)",background,P,P,F,none,P,P
+"no extra rule","color-mix(in oklab)",text,F,F,none,none,F,F
+"no extra rule","color-mix(in oklab)",text,P,P,none,none,P,P
+"no extra rule","color-mix(in oklab)",background,F,F,P,none,F,F
+"no extra rule","color-mix(in oklab)",background,P,P,F,none,P,P
+"@property","named or hex",text,F,F,F,F,P,F
+"@property","named or hex",text,P,P,P,none,P,P
+"@property","named or hex",background,F,F,F,F,P,F
+"@property","named or hex",background,P,P,P,none,P,P
+"@property","hsl()",text,F,F,F,F,P,F
+"@property","hsl()",text,P,P,P,none,P,P
+"@property","hsl()",background,F,F,F,F,P,F
+"@property","hsl()",background,P,P,P,none,P,P
+"@property","hwb()",text,F,F,F,F,P,F
+"@property","hwb()",text,P,P,P,none,P,P
+"@property","hwb()",background,F,F,F,F,P,F
+"@property","hwb()",background,P,P,P,none,P,P
+"@property","rgb(), alpha 0.99",text,F,F,F,none,P,F
+"@property","rgb(), alpha 0.99",text,P,P,P,none,P,P
+"@property","rgb(), alpha 0.99",background,F,F,F,none,P,F
+"@property","rgb(), alpha 0.99",background,P,P,P,none,P,P
+"@property","oklch()",text,F,F,none,none,P,F
+"@property","oklch()",text,P,P,none,none,P,P
+"@property","oklch()",background,F,F,P,none,P,F
+"@property","oklch()",background,P,P,F,none,P,P
+"@property","oklab()",text,F,F,none,none,P,F
+"@property","oklab()",text,P,P,none,none,P,P
+"@property","oklab()",background,F,F,P,none,P,F
+"@property","oklab()",background,P,P,F,none,P,P
+"@property","lch()",text,F,F,none,none,P,F
+"@property","lch()",text,P,P,none,none,P,P
+"@property","lch()",background,F,F,P,none,P,F
+"@property","lch()",background,P,P,F,none,P,P
+"@property","lab()",text,F,F,none,none,P,F
+"@property","lab()",text,P,P,none,none,P,P
+"@property","lab()",background,F,F,P,none,P,F
+"@property","lab()",background,P,P,F,none,P,P
+"@property","color(srgb)",text,F,F,none,none,P,F
+"@property","color(srgb)",text,P,P,none,none,P,P
+"@property","color(srgb)",background,F,F,P,none,P,F
+"@property","color(srgb)",background,P,P,F,none,P,P
+"@property","color-mix(in srgb)",text,F,F,none,none,P,F
+"@property","color-mix(in srgb)",text,P,P,none,none,P,P
+"@property","color-mix(in srgb)",background,F,F,P,none,P,F
+"@property","color-mix(in srgb)",background,P,P,F,none,P,P
+"@property","color-mix(in oklab)",text,F,F,none,none,P,F
+"@property","color-mix(in oklab)",text,P,P,none,none,P,P
+"@property","color-mix(in oklab)",background,F,F,P,none,P,F
+"@property","color-mix(in oklab)",background,P,P,F,none,P,P
+"@container","named or hex",text,F,F,F,F,P,F
+"@container","named or hex",text,P,P,P,none,P,P
+"@container","named or hex",background,F,F,F,F,P,F
+"@container","named or hex",background,P,P,P,none,P,P
+"@container","hsl()",text,F,F,F,F,P,F
+"@container","hsl()",text,P,P,P,none,P,P
+"@container","hsl()",background,F,F,F,F,P,F
+"@container","hsl()",background,P,P,P,none,P,P
+"@container","hwb()",text,F,F,F,F,P,F
+"@container","hwb()",text,P,P,P,none,P,P
+"@container","hwb()",background,F,F,F,F,P,F
+"@container","hwb()",background,P,P,P,none,P,P
+"@container","rgb(), alpha 0.99",text,F,F,F,none,P,F
+"@container","rgb(), alpha 0.99",text,P,P,P,none,P,P
+"@container","rgb(), alpha 0.99",background,F,F,F,none,P,F
+"@container","rgb(), alpha 0.99",background,P,P,P,none,P,P
+"@container","oklch()",text,F,F,none,none,P,F
+"@container","oklch()",text,P,P,none,none,P,P
+"@container","oklch()",background,F,F,P,none,P,F
+"@container","oklch()",background,P,P,F,none,P,P
+"@container","oklab()",text,F,F,none,none,P,F
+"@container","oklab()",text,P,P,none,none,P,P
+"@container","oklab()",background,F,F,P,none,P,F
+"@container","oklab()",background,P,P,F,none,P,P
+"@container","lch()",text,F,F,none,none,P,F
+"@container","lch()",text,P,P,none,none,P,P
+"@container","lch()",background,F,F,P,none,P,F
+"@container","lch()",background,P,P,F,none,P,P
+"@container","lab()",text,F,F,none,none,P,F
+"@container","lab()",text,P,P,none,none,P,P
+"@container","lab()",background,F,F,P,none,P,F
+"@container","lab()",background,P,P,F,none,P,P
+"@container","color(srgb)",text,F,F,none,none,P,F
+"@container","color(srgb)",text,P,P,none,none,P,P
+"@container","color(srgb)",background,F,F,P,none,P,F
+"@container","color(srgb)",background,P,P,F,none,P,P
+"@container","color-mix(in srgb)",text,F,F,none,none,P,F
+"@container","color-mix(in srgb)",text,P,P,none,none,P,P
+"@container","color-mix(in srgb)",background,F,F,P,none,P,F
+"@container","color-mix(in srgb)",background,P,P,F,none,P,P
+"@container","color-mix(in oklab)",text,F,F,none,none,P,F
+"@container","color-mix(in oklab)",text,P,P,none,none,P,P
+"@container","color-mix(in oklab)",background,F,F,P,none,P,F
+"@container","color-mix(in oklab)",background,P,P,F,none,P,P
+"@layer","named or hex",text,F,F,F,F,F,F
+"@layer","named or hex",text,P,P,P,none,P,P
+"@layer","named or hex",background,F,F,F,F,F,F
+"@layer","named or hex",background,P,P,P,none,P,P
+"@layer","hsl()",text,F,F,F,F,F,F
+"@layer","hsl()",text,P,P,P,none,P,P
+"@layer","hsl()",background,F,F,F,F,F,F
+"@layer","hsl()",background,P,P,P,none,P,P
+"@layer","hwb()",text,F,F,F,F,F,F
+"@layer","hwb()",text,P,P,P,none,P,P
+"@layer","hwb()",background,F,F,F,F,F,F
+"@layer","hwb()",background,P,P,P,none,P,P
+"@layer","rgb(), alpha 0.99",text,F,F,F,none,F,F
+"@layer","rgb(), alpha 0.99",text,P,P,P,none,P,P
+"@layer","rgb(), alpha 0.99",background,F,F,F,none,F,F
+"@layer","rgb(), alpha 0.99",background,P,P,P,none,P,P
+"@layer","oklch()",text,F,F,none,none,F,F
+"@layer","oklch()",text,P,P,none,none,P,P
+"@layer","oklch()",background,F,F,P,none,F,F
+"@layer","oklch()",background,P,P,F,none,P,P
+"@layer","oklab()",text,F,F,none,none,F,F
+"@layer","oklab()",text,P,P,none,none,P,P
+"@layer","oklab()",background,F,F,P,none,F,F
+"@layer","oklab()",background,P,P,F,none,P,P
+"@layer","lch()",text,F,F,none,none,F,F
+"@layer","lch()",text,P,P,none,none,P,P
+"@layer","lch()",background,F,F,P,none,F,F
+"@layer","lch()",background,P,P,F,none,P,P
+"@layer","lab()",text,F,F,none,none,F,F
+"@layer","lab()",text,P,P,none,none,P,P
+"@layer","lab()",background,F,F,P,none,F,F
+"@layer","lab()",background,P,P,F,none,P,P
+"@layer","color(srgb)",text,F,F,none,none,F,F
+"@layer","color(srgb)",text,P,P,none,none,P,P
+"@layer","color(srgb)",background,F,F,P,none,F,F
+"@layer","color(srgb)",background,P,P,F,none,P,P
+"@layer","color-mix(in srgb)",text,F,F,none,none,F,F
+"@layer","color-mix(in srgb)",text,P,P,none,none,P,P
+"@layer","color-mix(in srgb)",background,F,F,P,none,F,F
+"@layer","color-mix(in srgb)",background,P,P,F,none,P,P
+"@layer","color-mix(in oklab)",text,F,F,none,none,F,F
+"@layer","color-mix(in oklab)",text,P,P,none,none,P,P
+"@layer","color-mix(in oklab)",background,F,F,P,none,F,F
+"@layer","color-mix(in oklab)",background,P,P,F,none,P,P
+"@supports","named or hex",text,F,F,F,F,F,F
+"@supports","named or hex",text,P,P,P,none,P,P
+"@supports","named or hex",background,F,F,F,F,F,F
+"@supports","named or hex",background,P,P,P,none,P,P
+"@supports","hsl()",text,F,F,F,F,F,F
+"@supports","hsl()",text,P,P,P,none,P,P
+"@supports","hsl()",background,F,F,F,F,F,F
+"@supports","hsl()",background,P,P,P,none,P,P
+"@supports","hwb()",text,F,F,F,F,F,F
+"@supports","hwb()",text,P,P,P,none,P,P
+"@supports","hwb()",background,F,F,F,F,F,F
+"@supports","hwb()",background,P,P,P,none,P,P
+"@supports","rgb(), alpha 0.99",text,F,F,F,none,F,F
+"@supports","rgb(), alpha 0.99",text,P,P,P,none,P,P
+"@supports","rgb(), alpha 0.99",background,F,F,F,none,F,F
+"@supports","rgb(), alpha 0.99",background,P,P,P,none,P,P
+"@supports","oklch()",text,F,F,none,none,F,F
+"@supports","oklch()",text,P,P,none,none,P,P
+"@supports","oklch()",background,F,F,P,none,F,F
+"@supports","oklch()",background,P,P,F,none,P,P
+"@supports","oklab()",text,F,F,none,none,F,F
+"@supports","oklab()",text,P,P,none,none,P,P
+"@supports","oklab()",background,F,F,P,none,F,F
+"@supports","oklab()",background,P,P,F,none,P,P
+"@supports","lch()",text,F,F,none,none,F,F
+"@supports","lch()",text,P,P,none,none,P,P
+"@supports","lch()",background,F,F,P,none,F,F
+"@supports","lch()",background,P,P,F,none,P,P
+"@supports","lab()",text,F,F,none,none,F,F
+"@supports","lab()",text,P,P,none,none,P,P
+"@supports","lab()",background,F,F,P,none,F,F
+"@supports","lab()",background,P,P,F,none,P,P
+"@supports","color(srgb)",text,F,F,none,none,F,F
+"@supports","color(srgb)",text,P,P,none,none,P,P
+"@supports","color(srgb)",background,F,F,P,none,F,F
+"@supports","color(srgb)",background,P,P,F,none,P,P
+"@supports","color-mix(in srgb)",text,F,F,none,none,F,F
+"@supports","color-mix(in srgb)",text,P,P,none,none,P,P
+"@supports","color-mix(in srgb)",background,F,F,P,none,F,F
+"@supports","color-mix(in srgb)",background,P,P,F,none,P,P
+"@supports","color-mix(in oklab)",text,F,F,none,none,F,F
+"@supports","color-mix(in oklab)",text,P,P,none,none,P,P
+"@supports","color-mix(in oklab)",background,F,F,P,none,F,F
+"@supports","color-mix(in oklab)",background,P,P,F,none,P,P
+"@media","named or hex",text,F,F,F,F,F,F
+"@media","named or hex",text,P,P,P,none,P,P
+"@media","named or hex",background,F,F,F,F,F,F
+"@media","named or hex",background,P,P,P,none,P,P
+"@media","hsl()",text,F,F,F,F,F,F
+"@media","hsl()",text,P,P,P,none,P,P
+"@media","hsl()",background,F,F,F,F,F,F
+"@media","hsl()",background,P,P,P,none,P,P
+"@media","hwb()",text,F,F,F,F,F,F
+"@media","hwb()",text,P,P,P,none,P,P
+"@media","hwb()",background,F,F,F,F,F,F
+"@media","hwb()",background,P,P,P,none,P,P
+"@media","rgb(), alpha 0.99",text,F,F,F,none,F,F
+"@media","rgb(), alpha 0.99",text,P,P,P,none,P,P
+"@media","rgb(), alpha 0.99",background,F,F,F,none,F,F
+"@media","rgb(), alpha 0.99",background,P,P,P,none,P,P
+"@media","oklch()",text,F,F,none,none,F,F
+"@media","oklch()",text,P,P,none,none,P,P
+"@media","oklch()",background,F,F,P,none,F,F
+"@media","oklch()",background,P,P,F,none,P,P
+"@media","oklab()",text,F,F,none,none,F,F
+"@media","oklab()",text,P,P,none,none,P,P
+"@media","oklab()",background,F,F,P,none,F,F
+"@media","oklab()",background,P,P,F,none,P,P
+"@media","lch()",text,F,F,none,none,F,F
+"@media","lch()",text,P,P,none,none,P,P
+"@media","lch()",background,F,F,P,none,F,F
+"@media","lch()",background,P,P,F,none,P,P
+"@media","lab()",text,F,F,none,none,F,F
+"@media","lab()",text,P,P,none,none,P,P
+"@media","lab()",background,F,F,P,none,F,F
+"@media","lab()",background,P,P,F,none,P,P
+"@media","color(srgb)",text,F,F,none,none,F,F
+"@media","color(srgb)",text,P,P,none,none,P,P
+"@media","color(srgb)",background,F,F,P,none,F,F
+"@media","color(srgb)",background,P,P,F,none,P,P
+"@media","color-mix(in srgb)",text,F,F,none,none,F,F
+"@media","color-mix(in srgb)",text,P,P,none,none,P,P
+"@media","color-mix(in srgb)",background,F,F,P,none,F,F
+"@media","color-mix(in srgb)",background,P,P,F,none,P,P
+"@media","color-mix(in oklab)",text,F,F,none,none,F,F
+"@media","color-mix(in oklab)",text,P,P,none,none,P,P
+"@media","color-mix(in oklab)",background,F,F,P,none,F,F
+"@media","color-mix(in oklab)",background,P,P,F,none,P,P
+"@starting-style","named or hex",text,F,F,F,F,P,F
+"@starting-style","named or hex",text,P,P,P,none,P,P
+"@starting-style","named or hex",background,F,F,F,F,P,F
+"@starting-style","named or hex",background,P,P,P,none,P,P
+"@starting-style","hsl()",text,F,F,F,F,P,F
+"@starting-style","hsl()",text,P,P,P,none,P,P
+"@starting-style","hsl()",background,F,F,F,F,P,F
+"@starting-style","hsl()",background,P,P,P,none,P,P
+"@starting-style","hwb()",text,F,F,F,F,P,F
+"@starting-style","hwb()",text,P,P,P,none,P,P
+"@starting-style","hwb()",background,F,F,F,F,P,F
+"@starting-style","hwb()",background,P,P,P,none,P,P
+"@starting-style","rgb(), alpha 0.99",text,F,F,F,none,P,F
+"@starting-style","rgb(), alpha 0.99",text,P,P,P,none,P,P
+"@starting-style","rgb(), alpha 0.99",background,F,F,F,none,P,F
+"@starting-style","rgb(), alpha 0.99",background,P,P,P,none,P,P
+"@starting-style","oklch()",text,F,F,none,none,P,F
+"@starting-style","oklch()",text,P,P,none,none,P,P
+"@starting-style","oklch()",background,F,F,P,none,P,F
+"@starting-style","oklch()",background,P,P,F,none,P,P
+"@starting-style","oklab()",text,F,F,none,none,P,F
+"@starting-style","oklab()",text,P,P,none,none,P,P
+"@starting-style","oklab()",background,F,F,P,none,P,F
+"@starting-style","oklab()",background,P,P,F,none,P,P
+"@starting-style","lch()",text,F,F,none,none,P,F
+"@starting-style","lch()",text,P,P,none,none,P,P
+"@starting-style","lch()",background,F,F,P,none,P,F
+"@starting-style","lch()",background,P,P,F,none,P,P
+"@starting-style","lab()",text,F,F,none,none,P,F
+"@starting-style","lab()",text,P,P,none,none,P,P
+"@starting-style","lab()",background,F,F,P,none,P,F
+"@starting-style","lab()",background,P,P,F,none,P,P
+"@starting-style","color(srgb)",text,F,F,none,none,P,F
+"@starting-style","color(srgb)",text,P,P,none,none,P,P
+"@starting-style","color(srgb)",background,F,F,P,none,P,F
+"@starting-style","color(srgb)",background,P,P,F,none,P,P
+"@starting-style","color-mix(in srgb)",text,F,F,none,none,P,F
+"@starting-style","color-mix(in srgb)",text,P,P,none,none,P,P
+"@starting-style","color-mix(in srgb)",background,F,F,P,none,P,F
+"@starting-style","color-mix(in srgb)",background,P,P,F,none,P,P
+"@starting-style","color-mix(in oklab)",text,F,F,none,none,P,F
+"@starting-style","color-mix(in oklab)",text,P,P,none,none,P,P
+"@starting-style","color-mix(in oklab)",background,F,F,P,none,P,F
+"@starting-style","color-mix(in oklab)",background,P,P,F,none,P,P

@@ -1,0 +1,57 @@
+reference,elements,what,k,share,lo,hi
+fixed reference,44454,failed by axe as shipped,22591,0.5081882395285013,0.459809817469869,0.5551795284341795
+fixed reference,44454,failed by ibm as shipped,9524,0.21424393755342602,0.17236425676086597,0.25689095897444647
+fixed reference,44454,failed by hcs as shipped,10289,0.23145273766140279,0.18870077207225758,0.28037757924619794
+fixed reference,44454,failed by qualweb as shipped,22653,0.5095829396679714,0.44999999928178724,0.5655822108317126
+fixed reference,44454,failed by none of the three,17122,0.38516219012912223,0.3270385032047798,0.4448755983327844
+fixed reference,44454,neither failed nor sent to review by the three,3121,0.07020740540783732,0.05140065090886129,0.0919127061337187
+fixed reference,44454,"not failed, sent to review by at least one of the three",14001,0.3149547847212849,0.2662390678510597,0.36593782569377636
+without text hidden from assistive technology and pictographs,43044,failed by axe as shipped,22009,0.5113140042746956,0.4611986869835418,0.5587540611113718
+without text hidden from assistive technology and pictographs,43044,failed by ibm as shipped,9371,0.21770746213177214,0.1740124768093981,0.2606622367651997
+without text hidden from assistive technology and pictographs,43044,failed by hcs as shipped,10044,0.23334262614998605,0.1897398311494783,0.28314409192766216
+without text hidden from assistive technology and pictographs,43044,failed by qualweb as shipped,21949,0.5099200817767865,0.4483921764728653,0.5675095462136374
+without text hidden from assistive technology and pictographs,43044,failed by none of the three,16481,0.3828872781340024,0.3225946690927805,0.4443126015913514
+without text hidden from assistive technology and pictographs,43044,neither failed nor sent to review by the three,2906,0.06751231298206486,0.04858781183754956,0.08937983560739275
+without text hidden from assistive technology and pictographs,43044,"not failed, sent to review by at least one of the three",13575,0.3153749651519375,0.26543394486613336,0.3672720373531687
+also without text of 72 px and more,42681,failed by axe as shipped,21957,0.5144443663456807,0.4638189517462265,0.5623016823090482
+also without text of 72 px and more,42681,failed by ibm as shipped,9338,0.2187858766195731,0.17460978477484182,0.26190053110661154
+also without text of 72 px and more,42681,failed by hcs as shipped,9952,0.23317166889248142,0.1891831236733442,0.283559176936741
+also without text of 72 px and more,42681,failed by qualweb as shipped,21905,0.5132260256320142,0.4508616098235367,0.5710334115923112
+also without text of 72 px and more,42681,failed by none of the three,16257,0.38089548042454485,0.32065396363846926,0.4428988353746962
+also without text of 72 px and more,42681,neither failed nor sent to review by the three,2898,0.06789906515779855,0.04885540725546274,0.09001209245792618
+also without text of 72 px and more,42681,"not failed, sent to review by at least one of the three",13359,0.3129964152667463,0.26264135906359387,0.36545825233571066
+only text that one of the three engines fails or sends to review,41333,failed by axe as shipped,22591,0.546560859361769,0.49913506867568574,0.5924994971886789
+only text that one of the three engines fails or sends to review,41333,failed by ibm as shipped,9524,0.230421213074299,0.18606893270859245,0.2738525409726657
+only text that one of the three engines fails or sends to review,41333,failed by hcs as shipped,10289,0.24892942685021655,0.20376100608316172,0.29877358188548375
+only text that one of the three engines fails or sends to review,41333,failed by qualweb as shipped,22333,0.5403188735393027,0.47588810354704325,0.5982328321504442
+only text that one of the three engines fails or sends to review,41333,failed by none of the three,14001,0.33873660271453804,0.28430973401406995,0.39653458480367143
+only text that one of the three engines fails or sends to review,41333,neither failed nor sent to review by the three,0,0.0,0.0,0.0
+only text that one of the three engines fails or sends to review,41333,"not failed, sent to review by at least one of the three",14001,0.33873660271453804,0.28430973401406995,0.39653458480367143
+"both: only such text, without hidden text and pictographs",40138,failed by axe as shipped,22009,0.5483332502865116,0.49979153132093246,0.5955174551959901
+"both: only such text, without hidden text and pictographs",40138,failed by ibm as shipped,9371,0.23346953012108226,0.18802253416160156,0.27769891105340866
+"both: only such text, without hidden text and pictographs",40138,failed by hcs as shipped,10044,0.2502366834421247,0.20407358994150437,0.3017040231071796
+"both: only such text, without hidden text and pictographs",40138,failed by qualweb as shipped,21650,0.5393891075788529,0.4737519643945933,0.5985764654849313
+"both: only such text, without hidden text and pictographs",40138,failed by none of the three,13575,0.33820818177288353,0.28221254330126905,0.39644967922705343
+"both: only such text, without hidden text and pictographs",40138,neither failed nor sent to review by the three,0,0.0,0.0,0.0
+"both: only such text, without hidden text and pictographs",40138,"not failed, sent to review by at least one of the three",13575,0.33820818177288353,0.28221254330126905,0.39644967922705343
+worst pixels (5th percentile) below the limit,45579,failed by axe as shipped,22593,0.4956888040544988,0.44853029371878106,0.5404063215559511
+worst pixels (5th percentile) below the limit,45579,failed by ibm as shipped,9529,0.20906557844621426,0.16818154354253023,0.24979457971358923
+worst pixels (5th percentile) below the limit,45579,failed by hcs as shipped,10301,0.22600320322955747,0.1844712807149413,0.2741174962179745
+worst pixels (5th percentile) below the limit,45579,failed by qualweb as shipped,22750,0.4991333728252046,0.4413854271017408,0.5531346873276313
+worst pixels (5th percentile) below the limit,45579,failed by none of the three,18228,0.399921016257487,0.3433884523177001,0.4575714243214791
+worst pixels (5th percentile) below the limit,45579,neither failed nor sent to review by the three,3544,0.07775510651835275,0.05893016114759333,0.09949152901984133
+worst pixels (5th percentile) below the limit,45579,"not failed, sent to review by at least one of the three",14684,0.3221659097391342,0.27455932825388385,0.37259108629598475
+even the best pixels (95th percentile) below the limit,43871,failed by axe as shipped,22545,0.5138930044904378,0.46420273973143766,0.561561752904961
+even the best pixels (95th percentile) below the limit,43871,failed by ibm as shipped,9508,0.2167263112306535,0.17447245105871606,0.25980826488391356
+even the best pixels (95th percentile) below the limit,43871,failed by hcs as shipped,10281,0.23434615121606528,0.19118074640119057,0.2841267038442041
+even the best pixels (95th percentile) below the limit,43871,failed by qualweb as shipped,22548,0.513961386793098,0.4529988944483399,0.5710874149531034
+even the best pixels (95th percentile) below the limit,43871,failed by none of the three,16598,0.37833648651728935,0.31998049377745374,0.438615366240193
+even the best pixels (95th percentile) below the limit,43871,neither failed nor sent to review by the three,3100,0.07066171274874063,0.051678989301721816,0.09262522201218167
+even the best pixels (95th percentile) below the limit,43871,"not failed, sent to review by at least one of the three",13498,0.3076747737685487,0.25870501690482767,0.3587193042172864
+ratio below 3 for text of any size,20031,failed by axe as shipped,9532,0.47586241325944784,0.4188341068638689,0.5309555847159022
+ratio below 3 for text of any size,20031,failed by ibm as shipped,3820,0.19070440816734063,0.14180900029958549,0.24796904432723718
+ratio below 3 for text of any size,20031,failed by hcs as shipped,4329,0.21611502171633967,0.15660657887242432,0.2787484796397041
+ratio below 3 for text of any size,20031,failed by qualweb as shipped,8564,0.4275373171584045,0.3404620378524732,0.5136724601905066
+ratio below 3 for text of any size,20031,failed by none of the three,7751,0.3869502271479207,0.2978137901736827,0.4737583329254934
+ratio below 3 for text of any size,20031,neither failed nor sent to review by the three,1652,0.08247216813938396,0.056841709153965025,0.11596405477459108
+ratio below 3 for text of any size,20031,"not failed, sent to review by at least one of the three",6099,0.30447805900853675,0.22836372360332288,0.38492937897013435

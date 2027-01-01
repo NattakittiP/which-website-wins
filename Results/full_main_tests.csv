@@ -1,0 +1,4 @@
+battles,prediction,n,before,after,change,lo,hi,only_before,only_after,p,direction_as_predicted,p_holm,supported
+all text not measured before,Alfa agrees with the pixels more often once it keeps the style sheet,718,186,530,0.479108635097493,0.43117790709260084,0.5230853994490358,52,396,1.3256445689622938e-66,True,3.9769337068868813e-66,True
+all text not measured before,IBM contradicts the pixels less often once it reads the colours,718,102,105,0.004178272980501393,-0.02688813413969263,0.03631923327754595,65,68,0.8624034912671926,False,0.8624034912671926,False
+all text not measured before,HTML_CodeSniffer contradicts the pixels more often,718,74,123,0.06824512534818941,0.040502793296089384,0.09820821004838019,31,80,3.681632925244418e-06,True,7.363265850488836e-06,True

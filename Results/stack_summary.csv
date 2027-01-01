@@ -1,0 +1,23 @@
+item,value,sites
+tailwindcss,4.1.17,1640
+tailwind_vite,4.1.17,1640
+vite,7.3.2,1638
+vite,7.2.4,2
+react,19.2.6,1636
+react,19.2.3,2
+react,^18.3.1,2
+imports_tailwind4,True,1627
+imports_tailwind4,False,13
+v3_directives,False,1630
+v3_directives,True,10
+writes_oklch,False,1637
+writes_oklch,True,3
+writes_modern_colour,False,1505
+writes_modern_colour,True,135
+same_source_as_other,False,1628
+same_source_as_other,True,12
+"text outside rgb, imports_tailwind4=False",0 of 1007 elements,13
+"text outside rgb, imports_tailwind4=True",149215 of 230004 elements,1627
+uses Tailwind palette classes,True,1239
+uses Tailwind palette classes,False,401
+text outside rgb but no oklch in the source,148817 of 149215 elements,1395

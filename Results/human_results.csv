@@ -1,0 +1,39 @@
+rater,measure,k,n,value,lo,hi
+all,"same side as the pixels, primary: at least 10% from the limit",188.0,208.0,0.9038461538461539,0.8305987774381773,0.9633039531197464
+all,"same side as the pixels, all texts",211.0,240.0,0.8791666666666667,0.8042553191489362,0.942753533799669
+all,"same side as the pixels, at least 10% from the limit, without the three symbols",183.0,202.0,0.905940594059406,0.8277426954557598,0.9671380743477256
+all,"same side as the pixels, closer than 10% to the limit",23.0,32.0,0.71875,0.4473684210526316,0.9354838709677419
+all,"same side as the pixels, at least 10% from the limit, raters who gave the same answer in at least 4 of 5 repeats",90.0,100.0,0.9,0.7866629213483146,0.9814814814814815
+all,"same side as the pixels, stratum A, at least 10% from the limit",43.0,52.0,0.8269230769230769,0.6153846153846154,0.9697082767978289
+all,"same side as the pixels, stratum B, at least 10% from the limit",39.0,46.0,0.8478260869565217,0.6739130434782609,0.9811408106219426
+all,"same side as the pixels, stratum C, at least 10% from the limit",54.0,56.0,0.9642857142857143,0.8666666666666667,1.0
+all,"same side as the pixels, stratum D, at least 10% from the limit",52.0,54.0,0.9629629629629629,0.8536585365853658,1.0
+all,"texts on which more than half of their raters match the pixels, at least 10% from the limit",77.0,86.0,0.8953488372093024,0.8129297644077995,0.943959102854637
+R1,"same side as the pixels, at least 10% from the limit",19.0,23.0,0.8260869565217391,0.6286235235977387,0.9302134643693744
+R1,same answer in the repeats,,,0.8,,
+R2,"same side as the pixels, at least 10% from the limit",26.0,28.0,0.9285714285714286,0.7735463743160095,0.9801879358846942
+R2,same answer in the repeats,,,0.6,,
+R3,"same side as the pixels, at least 10% from the limit",23.0,27.0,0.8518518518518519,0.6752131457218702,0.9408407222375565
+R3,same answer in the repeats,,,0.6,,
+R4,"same side as the pixels, at least 10% from the limit",21.0,25.0,0.84,0.6534637839282114,0.9359654854332357
+R4,same answer in the repeats,,,1.0,,
+R5,"same side as the pixels, at least 10% from the limit",26.0,27.0,0.9629629629629629,0.8171653406642415,0.9934318540192149
+R5,same answer in the repeats,,,1.0,,
+R6,"same side as the pixels, at least 10% from the limit",24.0,25.0,0.96,0.8045593626380625,0.9929037664980126
+R6,same answer in the repeats,,,1.0,,
+R7,"same side as the pixels, at least 10% from the limit",25.0,27.0,0.9259259259259259,0.7663040731697686,0.9794453459390114
+R7,same answer in the repeats,,,0.6,,
+R8,"same side as the pixels, at least 10% from the limit",24.0,26.0,0.9230769230769231,0.7585844622837095,0.9786449115277237
+R8,same answer in the repeats,,,0.4,,
+all,pairs answered with no difference,7.0,240.0,0.029166666666666667,,
+all,"reading: easy, shipped text below the limit",16.0,64.0,0.25,,
+all,"reading: hard, shipped text below the limit",46.0,64.0,0.71875,,
+all,"reading: unreadable, shipped text below the limit",2.0,64.0,0.03125,,
+all,"reading: easy, shipped text at or above the limit",48.0,56.0,0.8571428571428571,,
+all,"reading: hard, shipped text at or above the limit",8.0,56.0,0.14285714285714285,,
+all,"reading: unreadable, shipped text at or above the limit",0.0,56.0,0.0,,
+all,"reading: easy, text painted at the limit",57.0,120.0,0.475,,
+all,"reading: hard, text painted at the limit",63.0,120.0,0.525,,
+all,"reading: unreadable, text painted at the limit",0.0,120.0,0.0,,
+all,"Fleiss' kappa, pairs",,100.0,0.6500368035955404,,
+all,prediction supported: lower limit of the primary share above 0.75,,8.0,1.0,,

@@ -1,0 +1,108 @@
+look,what,value,n,lo,hi,p
+how common,any colour outside rgb(),0.0830188679245283,1060,0.06787656911398904,0.10117254749033538,
+how common,"any colour outside rgb(), pages",88.0,1060,,,
+how common,at least 10% of the text,0.048113207547169815,1060,0.03678202433835671,0.06270785542062834,
+how common,"at least 10% of the text, pages",51.0,1060,,,
+how common,at least half of the text,0.01981132075471698,1060,0.012993840913845013,0.03009665761918922,
+how common,"at least half of the text, pages",21.0,1060,,,
+"notation, part M","oklab, text elements",1614.0,9830,,,
+"notation, part M","oklab, pages",34.0,50,,,
+"notation, part M","oklch, text elements",1501.0,9830,,,
+"notation, part M","oklch, pages",14.0,50,,,
+"notation, part M","color, text elements",1031.0,9830,,,
+"notation, part M","color, pages",12.0,50,,,
+"notation, part M","lab, text elements",864.0,9830,,,
+"notation, part M","lab, pages",14.0,50,,,
+"notation, part M","lch, text elements",179.0,9830,,,
+"notation, part M","lch, pages",1.0,50,,,
+"direction, all pages",IBM reports more: more,22.0,50,,,0.00015652179718017578
+"direction, all pages",IBM reports more: fewer,3.0,50,,,
+"direction, all pages",HTML_CodeSniffer reports more: more,17.0,50,,,1.52587890625e-05
+"direction, all pages",HTML_CodeSniffer reports more: fewer,0.0,50,,,
+"direction, all pages",IBM finds more: more,19.0,42,,,3.814697265625e-06
+"direction, all pages",IBM finds more: fewer,0.0,42,,,
+"direction, all pages",axe-core reports more: more,2.0,50,,,1.0
+"direction, all pages",axe-core reports more: fewer,1.0,50,,,
+"direction, all pages",HTML_CodeSniffer finds more: more,15.0,42,,,6.103515625e-05
+"direction, all pages",HTML_CodeSniffer finds more: fewer,0.0,42,,,
+"direction, all pages",axe-core finds more: more,0.0,42,,,1.0
+"direction, all pages",axe-core finds more: fewer,0.0,42,,,
+"direction, without a large banner or slow loading",IBM reports more: more,21.0,43,,,6.604194641113281e-05
+"direction, without a large banner or slow loading",IBM reports more: fewer,2.0,43,,,
+"direction, without a large banner or slow loading",HTML_CodeSniffer reports more: more,15.0,43,,,6.103515625e-05
+"direction, without a large banner or slow loading",HTML_CodeSniffer reports more: fewer,0.0,43,,,
+"direction, without a large banner or slow loading",IBM finds more: more,18.0,37,,,7.62939453125e-06
+"direction, without a large banner or slow loading",IBM finds more: fewer,0.0,37,,,
+"direction, without a large banner or slow loading",axe-core reports more: more,1.0,43,,,1.0
+"direction, without a large banner or slow loading",axe-core reports more: fewer,1.0,43,,,
+"direction, without a large banner or slow loading",HTML_CodeSniffer finds more: more,13.0,37,,,0.000244140625
+"direction, without a large banner or slow loading",HTML_CodeSniffer finds more: fewer,0.0,37,,,
+"direction, without a large banner or slow loading",axe-core finds more: more,0.0,37,,,1.0
+"direction, without a large banner or slow loading",axe-core finds more: fewer,0.0,37,,,
+"direction, counts equal before and after",IBM reports more: more,19.0,42,,,0.00022125244140625
+"direction, counts equal before and after",IBM reports more: fewer,2.0,42,,,
+"direction, counts equal before and after",HTML_CodeSniffer reports more: more,15.0,42,,,6.103515625e-05
+"direction, counts equal before and after",HTML_CodeSniffer reports more: fewer,0.0,42,,,
+"direction, counts equal before and after",IBM finds more: more,16.0,36,,,3.0517578125e-05
+"direction, counts equal before and after",IBM finds more: fewer,0.0,36,,,
+"direction, counts equal before and after",axe-core reports more: more,1.0,42,,,1.0
+"direction, counts equal before and after",axe-core reports more: fewer,0.0,42,,,
+"direction, counts equal before and after",HTML_CodeSniffer finds more: more,13.0,36,,,0.000244140625
+"direction, counts equal before and after",HTML_CodeSniffer finds more: fewer,0.0,36,,,
+"direction, counts equal before and after",axe-core finds more: more,0.0,36,,,1.0
+"direction, counts equal before and after",axe-core finds more: fewer,0.0,36,,,
+"direction, at least half of the text measured",IBM reports more: more,18.0,39,,,0.0004024505615234375
+"direction, at least half of the text measured",IBM reports more: fewer,2.0,39,,,
+"direction, at least half of the text measured",HTML_CodeSniffer reports more: more,14.0,39,,,0.0001220703125
+"direction, at least half of the text measured",HTML_CodeSniffer reports more: fewer,0.0,39,,,
+"direction, at least half of the text measured",IBM finds more: more,18.0,37,,,7.62939453125e-06
+"direction, at least half of the text measured",IBM finds more: fewer,0.0,37,,,
+"direction, at least half of the text measured",axe-core reports more: more,0.0,39,,,1.0
+"direction, at least half of the text measured",axe-core reports more: fewer,1.0,39,,,
+"direction, at least half of the text measured",HTML_CodeSniffer finds more: more,14.0,37,,,0.0001220703125
+"direction, at least half of the text measured",HTML_CodeSniffer finds more: fewer,0.0,37,,,
+"direction, at least half of the text measured",axe-core finds more: more,0.0,37,,,1.0
+"direction, at least half of the text measured",axe-core finds more: fewer,0.0,37,,,
+"direction, at least half of the text with such colours",IBM reports more: more,11.0,21,,,0.0224609375
+"direction, at least half of the text with such colours",IBM reports more: fewer,2.0,21,,,
+"direction, at least half of the text with such colours",HTML_CodeSniffer reports more: more,12.0,21,,,0.00048828125
+"direction, at least half of the text with such colours",HTML_CodeSniffer reports more: fewer,0.0,21,,,
+"direction, at least half of the text with such colours",IBM finds more: more,11.0,18,,,0.0009765625
+"direction, at least half of the text with such colours",IBM finds more: fewer,0.0,18,,,
+"direction, at least half of the text with such colours",axe-core reports more: more,1.0,21,,,1.0
+"direction, at least half of the text with such colours",axe-core reports more: fewer,0.0,21,,,
+"direction, at least half of the text with such colours",HTML_CodeSniffer finds more: more,11.0,18,,,0.0009765625
+"direction, at least half of the text with such colours",HTML_CodeSniffer finds more: fewer,0.0,18,,,
+"direction, at least half of the text with such colours",axe-core finds more: more,0.0,18,,,1.0
+"direction, at least half of the text with such colours",axe-core finds more: fewer,0.0,18,,,
+"direction, less than half",IBM reports more: more,11.0,29,,,0.00634765625
+"direction, less than half",IBM reports more: fewer,1.0,29,,,
+"direction, less than half",HTML_CodeSniffer reports more: more,5.0,29,,,0.0625
+"direction, less than half",HTML_CodeSniffer reports more: fewer,0.0,29,,,
+"direction, less than half",IBM finds more: more,8.0,24,,,0.0078125
+"direction, less than half",IBM finds more: fewer,0.0,24,,,
+"direction, less than half",axe-core reports more: more,1.0,29,,,1.0
+"direction, less than half",axe-core reports more: fewer,1.0,29,,,
+"direction, less than half",HTML_CodeSniffer finds more: more,4.0,24,,,0.125
+"direction, less than half",HTML_CodeSniffer finds more: fewer,0.0,24,,,
+"direction, less than half",axe-core finds more: more,0.0,24,,,1.0
+"direction, less than half",axe-core finds more: fewer,0.0,24,,,
+"one page left out, part M","axe, supported",0.9757942511346445,50,0.9701492537313433,0.9861751152073732,
+"one page left out, part M","axe, found",0.6335952848722987,50,0.6053550640279395,0.662217659137577,
+"one page left out, part M","axe, share of unsupported failures on the three pages with most",0.875,16,,,
+"one page left out, part M","ibm, supported",0.6962843295638126,50,0.6217303822937625,0.8778004073319755,
+"one page left out, part M","ibm, found",0.42337917485265225,50,0.359720605355064,0.4478723404255319,
+"one page left out, part M","ibm, share of unsupported failures on the three pages with most",0.8031914893617021,188,,,
+"one page left out, part M","hcs, supported",0.919921875,50,0.8879781420765027,0.937246963562753,
+"one page left out, part M","hcs, found",0.462671905697446,50,0.37834691501746215,0.49042553191489363,
+"one page left out, part M","hcs, share of unsupported failures on the three pages with most",0.6341463414634146,41,,,
+"one page left out, part M","alfa, supported",0.3016069221260816,50,0.24766977363515313,0.41638225255972694,
+"one page left out, part M","alfa, found",0.23968565815324164,50,0.1921443736730361,0.2840512223515716,
+"one page left out, part M","alfa, share of unsupported failures on the three pages with most",0.8106194690265487,565,,,
+"one page left out, part M","qualweb, supported",0.6233885819521179,50,0.5748440748440748,0.6764112903225806,
+"one page left out, part M","qualweb, found",0.6650294695481336,50,0.6437718277066357,0.6827515400410678,
+"one page left out, part M","qualweb, share of unsupported failures on the three pages with most",0.45232273838630804,409,,,
+"low-contrast text, part R",failed by none of the three,0.0898876404494382,1780,,,
+"low-contrast text, part R",neither failed nor sent to review,0.033707865168539325,1780,,,
+"low-contrast text, part M",failed by none of the three,0.2288801571709234,1018,,,
+"low-contrast text, part M",neither failed nor sent to review,0.05992141453831041,1018,,,

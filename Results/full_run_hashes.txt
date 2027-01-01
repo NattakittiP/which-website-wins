@@ -1,0 +1,4 @@
+# SHA-256 of the packed records of the full measurement, written 2026-12-31 09:11 +0700, after the run ended and before the analysis
+54c494ba69611532cd9e32cad68f841895903d77f9a45fb75abd250e77c14756 *Results/raw/full_main_records.jsonl.gz
+64175ad9eacbcbe1cf879c43e95f03fb5b0305590d6b1f7f3619d8ea92e5968f *Results/raw/full_holdout_records.jsonl.gz
+fa6d9fccdcb41ba9e3d2d5113884728e38ba76f3e8e4c071cd0d518f8f56a384 *Results/full_unmeasured_sites.csv

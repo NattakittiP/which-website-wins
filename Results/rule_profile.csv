@@ -1,0 +1,84 @@
+engine,rule,shared_check,failures,sites,share
+axe,color-contrast,contrast,21160,1114,0.7877885331347729
+axe,button-name,button,1700,284,0.06329113924050633
+axe,label,label,878,224,0.03268801191362621
+axe,dlitem,not shared,728,2,0.02710349962769918
+axe,aria-prohibited-attr,not shared,605,48,0.02252419955323902
+axe,label-content-name-mismatch,not shared,585,188,0.021779597915115412
+axe,select-name,label,428,221,0.015934475055845124
+axe,scrollable-region-focusable,not shared,233,114,0.008674609084139985
+axe,nested-interactive,not shared,156,16,0.00580789277736411
+axe,link-name,link,105,33,0.00390915860014892
+axe,aria-command-name,not shared,82,4,0.003052866716306776
+axe,meta-viewport,not shared,72,72,0.002680565897244974
+axe,listitem,not shared,39,9,0.0014519731943410275
+axe,image-alt,alt,34,2,0.0012658227848101266
+axe,aria-allowed-attr,not shared,20,1,0.0007446016381236039
+axe,list,not shared,14,13,0.0005212211466865227
+axe,aria-required-children,not shared,9,8,0.00033507073715562173
+axe,aria-hidden-focus,not shared,6,3,0.00022338049143708115
+axe,definition-list,not shared,4,3,0.0001489203276247208
+axe,aria-input-field-name,not shared,2,1,7.44601638123604e-05
+hcs,Principle1.Guideline1_4.1_4_3.G18.Fail,contrast,10918,454,0.5916973769781053
+hcs,Principle4.Guideline4_1.4_1_2.H91.Button.Name,button,1899,363,0.10291567309776718
+hcs,Principle1.Guideline1_3.1_3_1.F68,label,1498,560,0.08118361153262518
+hcs,"Principle2.Guideline2_4.2_4_1.G1,G123,G124.NoSuchID",not shared,813,87,0.04406026446997616
+hcs,Principle4.Guideline4_1.4_1_2.H91.InputText.Name,label,812,425,0.04400606980273141
+hcs,Principle1.Guideline1_4.1_4_3.G145.Fail,contrast,528,129,0.028614784305224367
+hcs,Principle4.Guideline4_1.4_1_2.H91.Select.Name,label,423,216,0.02292434424452634
+hcs,Principle4.Guideline4_1.4_1_2.H91.InputRange.Name,label,406,150,0.022003034901365705
+hcs,Principle4.Guideline4_1.4_1_2.H91.InputNumber.Name,label,246,32,0.013331888142206807
+hcs,Principle4.Guideline4_1.4_1_2.H91.InputEmail.Name,label,176,156,0.009538261435074788
+hcs,Principle4.Guideline4_1.4_1_2.H91.Textarea.Name,label,146,111,0.007912421417732496
+hcs,Principle4.Guideline4_1.4_1_1.F77,not shared,105,21,0.005690440060698027
+hcs,Principle4.Guideline4_1.4_1_2.H91.A.NoContent,link,102,32,0.005527856058963798
+hcs,Principle4.Guideline4_1.4_1_2.H91.Div.Name,not shared,74,3,0.00401040537611099
+hcs,Principle4.Guideline4_1.4_1_2.H91.InputFile.Name,label,67,54,0.003631042705397789
+hcs,Principle4.Guideline4_1.4_1_2.H91.InputDate.Name,label,49,31,0.002655538694992413
+hcs,Principle1.Guideline1_1.1_1_1.H37,alt,34,2,0.001842618686321266
+hcs,Principle4.Guideline4_1.4_1_2.H91.InputCheckbox.Name,label,34,7,0.001842618686321266
+hcs,Principle3.Guideline3_2.3_2_2.H32.2,not shared,28,17,0.0015174506828528073
+hcs,Principle4.Guideline4_1.4_1_2.H91.InputTel.Name,label,24,24,0.001300672013873835
+hcs,Principle4.Guideline4_1.4_1_2.H91.InputColor.Name,label,24,14,0.001300672013873835
+hcs,Principle4.Guideline4_1.4_1_2.H91.InputPassword.Name,label,20,20,0.0010838933448948623
+hcs,Principle4.Guideline4_1.4_1_2.H91.Span.Name,not shared,8,1,0.00043355733795794494
+hcs,Principle1.Guideline1_1.1_1_1.H30.2,link,5,3,0.00027097333622371557
+hcs,Principle4.Guideline4_1.4_1_2.H91.InputDatetime-local.Name,not shared,5,2,0.00027097333622371557
+hcs,Principle4.Guideline4_1.4_1_2.H91.InputSearch.Name,label,4,4,0.00021677866897897247
+hcs,Principle4.Guideline4_1.4_1_2.H91.InputTime.Name,label,3,3,0.00016258400173422936
+hcs,"Principle1.Guideline1_3.1_3_1.H43,H63",not shared,1,1,5.419466724474312e-05
+ibm,text_contrast_sufficient,contrast,9810,556,0.4126356523933709
+ibm,svg_graphics_labelled,not shared,7220,579,0.3036931101202995
+ibm,input_label_exists,button,1670,281,0.07024480524943215
+ibm,input_label_exists,label,1341,358,0.05640615798771768
+ibm,label_name_visible,not shared,1043,171,0.0438714562126693
+ibm,table_headers_related,not shared,514,10,0.021620257424076722
+ibm,target_spacing_sufficient,not shared,461,16,0.019390931269454025
+ibm,aria_complementary_labelled,not shared,322,264,0.013544207958273744
+ibm,skip_main_exists,not shared,263,263,0.011062505257844704
+ibm,aria_article_label_unique,not shared,223,24,0.009379994952469084
+ibm,aria_id_unique,not shared,124,30,0.005215781946664423
+ibm,a_text_purpose,link,105,33,0.004416589551611004
+ibm,aria_application_labelled,not shared,101,70,0.004248338521073441
+ibm,aria_form_label_unique,not shared,98,43,0.00412215024817027
+ibm,img_alt_redundant,not shared,78,7,0.00328089509548246
+ibm,aria_hidden_nontabbable,not shared,75,6,0.0031547068225792883
+ibm,aria_complementary_label_unique,not shared,65,3,0.002734079246235383
+ibm,label_content_exists,not shared,60,41,0.002523765458063431
+ibm,aria_descendant_valid,not shared,45,10,0.0018928240935475729
+ibm,img_alt_valid,alt,34,2,0.0014301337595692774
+ibm,aria_navigation_label_unique,not shared,33,16,0.0013880710019348868
+ibm,aria_region_labelled,not shared,20,5,0.0008412551526878103
+ibm,aria_role_valid,not shared,10,3,0.00042062757634390513
+ibm,aria_widget_labelled,not shared,8,7,0.0003365020610751241
+ibm,html_lang_exists,not shared,8,8,0.0003365020610751241
+ibm,aria_eventhandler_role_valid,not shared,8,1,0.0003365020610751241
+ibm,input_checkboxes_grouped,not shared,7,3,0.00029443930344073355
+ibm,aria_application_label_unique,not shared,6,3,0.00025237654580634306
+ibm,aria_main_label_unique,not shared,6,3,0.00025237654580634306
+ibm,label_ref_valid,not shared,5,2,0.00021031378817195257
+ibm,aria_region_label_unique,not shared,4,2,0.00016825103053756205
+ibm,input_label_before,not shared,3,1,0.00012618827290317153
+ibm,element_orientation_unlocked,not shared,2,2,8.412551526878102e-05
+ibm,aria_child_tabbable,not shared,1,1,4.206275763439051e-05
+ibm,table_headers_exists,not shared,1,1,4.206275763439051e-05

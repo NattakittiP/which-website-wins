@@ -1,0 +1,13 @@
+rule,n,same,opposite,opposite_all_reports
+"axe-core, as shipped",1766,1248,232,232
+"axe-core, as shipped, with review",1766,1288,369,379
+"axe-core, as rgb",1766,1249,227,227
+"axe-core, as rgb, with review",1766,1286,367,376
+"IBM, as shipped",1766,655,240,241
+"IBM, as shipped, with review",1766,1024,482,498
+"IBM, as rgb",1766,1241,231,230
+"IBM, as rgb, with review",1766,1461,202,280
+"HTML_CodeSniffer, as shipped",1766,613,176,175
+"HTML_CodeSniffer, as shipped, with review",1766,1102,498,514
+"HTML_CodeSniffer, as rgb",1766,1113,296,296
+"HTML_CodeSniffer, as rgb, with review",1766,1194,469,547

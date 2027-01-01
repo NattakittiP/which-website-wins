@@ -1,0 +1,9 @@
+# Public pages: records of 2027-01-01 02:01 to 05:46 (UTC+07:00) and results of the locked analysis
+2658208a5f0c76893f4fb40889cccaaf399e0245bb5a803f1a4734b709955958 *Results/raw/public_records.jsonl.gz
+721bf08e1a47150aaea1fd9504fd4c038670874b0a85a54673ee03538b1dc663 *Results/public_flow.csv
+03deb5de02ce0aa7fc3e94468b423ea1929dee2291b790c3943149c56ed77510 *Results/public_pages.csv
+80b515ac0fbc9d2e2c3d52f5d56edc8633072044fcdfa7dc39441365a91e100a *Results/public_tests.csv
+2fd65c0408bdb6220aaea0790007fe1f0fe852f9caa5a7ee8980d1e8c40059e9 *Results/public_shares.csv
+c7803d4fdf2c34eae0244b5568b9bf776e8bdbd7f2d2e2540a01ffb7f115ee56 *Results/public_engines.csv
+7414d5f1abd124098c0a469686ac5fc0ac27ae5e7ad307b4a217438b16d7446c *Results/public_exploratory.csv
+26360d3c686817fd4da08337bdf141c0ffb43f9bf3690e6f2bc3ed40a2135a17 *Code/53_public_exploratory.py

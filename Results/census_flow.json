@@ -1,0 +1,18 @@
+{
+ "battles": 817,
+ "sites": 1634,
+ "site_errors": [
+  "019f65e5-7a4c-71f1-be04-ebf8be373bdb_b",
+  "019f6bd9-6b20-7c3d-a441-d0a6b21f3de4_b",
+  "019fa00c-7c35-7c2a-a7c2-7d7f6f916e48_b"
+ ],
+ "flagged": 33589,
+ "lost": 75,
+ "measured": 31524,
+ "below": 30063,
+ "subset_sites": 198,
+ "other_measured": 15104,
+ "repeated": 1634,
+ "repeat_same_class": 1580,
+ "repeat_max_abs_diff_p95": 0.9882785664466598
+}

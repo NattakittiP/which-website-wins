@@ -1,0 +1,3 @@
+DIFFERS ('half or more', 'ibm', 'hcs', 'before') 95 96
+DIFFERS ('half or more', 'ibm', 'hcs', 'change') 0.1137005649717514 0.11299435028248588
+holdout: 1943 battles, 1766 compared; 627 of 629 values match

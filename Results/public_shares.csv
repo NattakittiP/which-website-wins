@@ -1,0 +1,15 @@
+part,pages_with,k,n,share,lo,hi
+R,text with a colour outside rgb(),2,50,0.04,0.011038884327619809,0.1346009068750702
+R,at least 10% of the text with such a colour,1,50,0.02,0.003539259271646236,0.10495443589637815
+R,text below the limit in the pixels,31,50,0.62,0.4815044693099298,0.7413721068980641
+R,a count of failures that changes without any change by the study,4,50,0.08,0.03154951408859299,0.18838246918342838
+R,a consent banner on more than a quarter of the view,7,50,0.14,0.06950833427016294,0.2618619371058554
+R,a style sheet that Alfa cannot read,22,50,0.44,0.3116219921125717,0.5769397197834315
+R,"(elements, not pages) visible text with a measured contrast",9338,11483,0.8132021248802578,,
+M,text with a colour outside rgb(),50,50,1.0,0.9286524008666414,1.0000000000000002
+M,at least 10% of the text with such a colour,50,50,1.0,0.9286524008666414,1.0000000000000002
+M,text below the limit in the pixels,42,50,0.84,0.7148578393696501,0.916625793219666
+M,a count of failures that changes without any change by the study,8,50,0.16,0.08337420678033404,0.2851421606303499
+M,a consent banner on more than a quarter of the view,6,50,0.12,0.056176001509322754,0.23804817383202992
+M,a style sheet that Alfa cannot read,25,50,0.5,0.3664451431682858,0.6335548568317143
+M,"(elements, not pages) visible text with a measured contrast",8258,10916,0.7565042139978014,,

@@ -1,0 +1,301 @@
+site,uid,group,ratio,thr,px,bold,outcome,now_px,kind,stop,placed,alpha,as_rule,layered,used,rule_repeated,passes_layered
+019f9fe2-6c07-7427-afde-d6bbde9785c8_a,517,above,7.349447237421011,4.5,11.0,False,F,11.0,first background is see-through,opaque,False,0.4,1.0290606191296718,7.361446028047608,True,True,True
+019f7283-9e1a-7abb-b732-52d4cba6736c_a,95,above,16.064347634688218,4.5,20.0,False,F,20.0,first background is see-through,opaque,False,0.6,4.084375013749718,15.978556721915268,True,True,True
+019fa049-66b1-73c4-8a16-861fbb9a41a1_a,13,above,11.275227559438143,3.0,72.0,True,F,72.0,gradient on the element itself,own picture or gradient,False,,1.0,,True,True,False
+019fa049-66b1-73c4-8a16-861fbb9a41a1_a,217,above,6.724979726780876,4.5,16.0,False,F,16.0,first background is see-through,opaque,False,0.5,1.2977566634071198,7.275970971260273,True,True,True
+019f90a3-81dd-7d11-81e8-add0dd3b583f_b,66,above,13.816588102059342,4.5,18.0,True,,,,,,,,,False,False,False
+019f69a9-cfda-74ce-878c-8c1eb5f2c090_a,61,above,8.72185143023562,4.5,14.0,False,F,14.0,first background is see-through,opaque,False,0.1,1.4843574508746438,9.393977929473925,True,True,True
+019fa028-a8bd-7e16-8d8c-41d476dbee6e_a,260,above,11.631883198641283,4.5,12.0,False,F,12.0,first background is see-through,opaque,False,0.6,2.7516114877471316,11.592073718533841,True,True,True
+019fa028-a8bd-7e16-8d8c-41d476dbee6e_a,425,above,15.78315313587725,4.5,14.0,False,F,14.0,first background is see-through,opaque,False,0.6,3.7255944805342174,15.695299302255378,True,True,True
+019f6a3d-8126-7f35-8d3b-64b43e003675_b,213,above,8.50243621390006,4.5,10.0,False,F,10.0,first background is see-through,opaque,True,0.7,4.373209499856944,10.86423914502401,True,True,True
+019f6954-9dd2-72d4-9d85-37dcef69939c_a,53,above,15.3350980979978,4.5,14.0,False,F,14.0,first background is see-through,picture or gradient above,False,0.5,2.8623315415445525,,True,True,False
+019f8c55-3fa3-7620-9127-68862dcc6b6e_b,331,above,7.415035856390039,4.5,12.0,False,F,12.0,first background is see-through,picture or gradient above,False,0.15,1.6762276035381733,,True,True,False
+019f8c55-3fa3-7620-9127-68862dcc6b6e_b,502,above,7.453706335593027,4.5,12.0,False,F,12.0,first background is see-through,picture or gradient above,False,0.15,1.6762276035381733,,True,True,False
+019f6400-6b3d-7c0b-93fc-216ee2d033a6_a,95,above,6.196412306361255,4.5,11.0,False,,,,,,,,,False,False,False
+019f31fe-6990-770f-88dd-106d0d26123b_a,92,above,12.081708205389194,4.5,10.0,False,F,10.0,first background is see-through,opaque,False,0.1,1.2711428554732238,9.845542470321945,True,True,True
+019f31fe-6990-770f-88dd-106d0d26123b_a,106,above,11.624405844463611,4.5,12.0,False,F,12.0,first background is see-through,opaque,False,0.05,1.4843574508746438,11.901115874774971,True,True,True
+019f5394-c924-7d0a-a94f-d6eb97b112e3_b,36,above,10.975940942723579,4.5,12.0,False,F,12.0,first background is see-through,opaque,True,0.05,1.0896904669014151,11.796584447619399,True,True,True
+019f1c10-f154-7855-bfab-85080b91914c_b,193,above,13.06835928854171,4.5,14.0,False,,,,,,,,,False,False,False
+019f7572-ec26-7b5a-b2a5-071324c1cb13_a,61,above,5.764756823849171,4.5,10.0,False,F,10.0,first background is see-through,opaque,True,0.74902,3.1167641438131612,5.769945779617317,True,True,True
+019f7572-ec26-7b5a-b2a5-071324c1cb13_a,62,above,5.534903344981681,4.5,10.0,False,F,10.0,first background is see-through,opaque,True,0.74902,2.9592023490143933,5.530185745116576,True,True,True
+019fa410-bfa8-7349-be59-01eb3f064aa6_a,5,above,7.102034407408324,4.5,14.0,False,F,14.0,first background is see-through,picture or gradient above,False,0.7,2.756239873374085,,True,True,False
+019f2830-a1a0-7b0a-a4c5-5fccc72d7f56_a,295,above,6.803611848197751,4.5,12.0,False,F,12.0,first background is see-through,opaque,False,0.8,3.6423778949839125,6.9517866419421654,True,True,True
+019f99ff-6667-7541-b5c7-793a3729d573_a,130,above,6.851705091065816,4.5,11.0,False,F,11.0,first background is see-through,opaque,False,0.5,1.2977566634071198,6.842769444884304,True,True,True
+019fb6be-5311-7caa-a852-93d53d4b6dcc_a,325,above,6.548986522466488,4.5,12.0,True,F,12.0,first background is see-through,opaque,False,0.1,2.5092806494607984,6.512326623731539,True,True,True
+019f888f-334a-785b-a5ac-9fd7637a98de_b,92,above,5.769364926635232,4.5,14.0,False,F,14.0,first background is see-through,picture or gradient above,False,0.035,2.6022084428796197,,True,True,False
+019fb1d3-7fb6-7e64-92bb-eec19c58dbff_a,20,above,6.708697496039722,4.5,12.0,False,F,12.0,first background is see-through,opaque,False,0.6,1.5763751904693635,6.705912955956221,True,True,True
+019f7a76-1531-7c68-b399-03b7a699feef_b,15,above,7.29098245569429,4.5,14.0,True,F,14.0,first background is see-through,picture or gradient above,True,0.5,1.2977566634071198,,True,True,False
+019f835a-5b6b-7c1a-bdce-ee1365a79fd5_a,382,above,7.184755141515043,4.5,12.0,False,F,12.0,first background is see-through,opaque,False,0.4,1.0535705097807684,7.186568248833245,True,True,True
+019f6f85-1aef-7f84-87c0-6977c5d6176d_b,55,above,8.35226451857517,4.5,11.0,False,,,,,,,,,False,False,False
+019f99cb-7d68-7288-99f8-c4cd02a2bace_b,183,above,5.910884144602369,4.5,12.0,False,F,12.0,first background is see-through,opaque,False,0.8,2.9127359666720536,5.926494509364527,True,True,True
+019fb642-c05e-7fe2-bb36-3e5992dae38e_b,131,above,10.76243445333221,4.5,14.0,False,,,,,,,,,False,False,False
+019f4bb9-a335-7a28-b287-a9b6a466867e_a,218,above,7.616480644230352,4.5,12.0,False,F,12.0,first background is see-through,picture or gradient above,False,0.8,4.4257144602245795,,True,True,False
+019f55c1-e5e0-769c-a389-557492d4e9a9_b,127,above,4.883067976831406,4.5,12.0,True,F,12.0,first background is see-through,opaque,False,0.1,2.4700468039324184,4.892473854332411,True,True,True
+019fa02c-170b-78a7-976e-6b29e3bdd135_b,535,above,12.698644564351927,4.5,12.0,False,F,12.0,first background is see-through,opaque,False,0.6,3.1538767390449487,12.724038555349424,True,True,True
+019fa02c-170b-78a7-976e-6b29e3bdd135_b,736,above,12.698644564351927,4.5,12.0,False,F,12.0,first background is see-through,opaque,False,0.6,3.1538767390449487,12.724038555349424,True,True,True
+019fa02c-170b-78a7-976e-6b29e3bdd135_b,750,above,17.23062795202872,4.5,16.0,False,F,16.0,first background is see-through,opaque,False,0.6,4.2702488427577485,17.22794370608137,True,True,True
+019fb6c2-f5b4-724d-a6a1-edbfb13cb7c0_a,259,above,7.626199061552389,4.5,11.0,False,F,11.0,first background is see-through,opaque,False,0.5,1.5230081471551178,7.753996689939235,True,True,True
+019f28a5-bf72-7fd4-a5c4-f6eeae03b1c6_a,42,above,7.531965525410544,4.5,12.0,False,F,12.0,first background is see-through,picture or gradient above,True,0.8,4.4257144602245795,,True,True,False
+019fba52-8da6-79b5-a22c-7b9e38483844_a,30,above,8.057461038432649,4.5,14.0,True,F,14.0,first background is see-through,picture or gradient above,False,0.54902,2.253636782877866,,True,True,False
+019f69f9-df6e-7bfd-bc37-f4fc111255f9_a,89,above,15.911072447178357,4.5,13.0,False,F,13.0,first background is see-through,opaque,False,0.02,1.2028497169552979,16.27236480776164,True,True,True
+019f7b7e-5050-7e44-818c-2d1cc955d754_a,10,above,7.29098245569429,4.5,14.0,False,F,14.0,first background is see-through,opaque,True,0.5,1.2977566634071198,7.275970877354949,True,True,True
+019f74bb-e611-7f30-98e1-271904b29772_a,12,above,7.487593438309308,4.5,12.0,False,F,12.0,first background is see-through,opaque,False,0.6,1.812488732713003,7.547787679499186,True,True,True
+019f810d-94ea-7868-b7f7-cd9bbe78f4eb_b,53,above,6.045525854408191,4.5,12.0,False,F,12.0,first background is see-through,opaque,False,0.05,2.5629046452471216,6.066975716689544,True,True,True
+019fa013-e802-7283-a0ab-9d1b6cb41a41_a,264,above,6.964288429437334,4.5,14.0,False,F,14.0,first background is see-through,opaque,False,0.8,3.6423778949839125,6.956515920941161,True,True,True
+019f2f9f-7468-7351-8d8b-baed283fb1c8_b,375,above,13.843450695690482,4.5,12.0,False,F,12.0,first background is see-through,opaque,False,0.3,1.5924668919550249,14.127240599132795,True,True,True
+019f2711-1031-7ab0-bd27-0bbafe9cb395_b,155,above,9.742757653919007,4.5,14.0,True,F,14.0,first background is see-through,opaque,False,0.65098,3.073650976275249,9.761238954507672,True,True,True
+019f53c5-6a07-7da2-b2c8-ab36fd1ce070_b,60,above,6.07960211963121,4.5,14.0,False,F,14.0,first background is see-through,opaque,False,0.0313726,2.6522968156470763,6.26656730667364,True,True,True
+019fad65-c1bc-7b2a-8afd-2e2031dd8388_a,61,above,10.97854079626942,4.5,14.0,False,F,14.0,first background is see-through,picture or gradient above,False,0.701961,4.339426253223776,,True,True,False
+019fad51-43b4-7f82-8ac8-ed998f195425_a,176,above,8.49149159808239,3.0,20.0,True,F,20.0,first background is see-through,opaque,False,0.5,1.5791405940843628,8.436148558070776,True,True,True
+019f90ec-f901-7081-8c3e-a5e7d9dfcff8_a,257,above,11.61544987990309,4.5,10.0,False,F,10.0,first background is see-through,opaque,False,0.4,1.6083937569909403,11.739916906778692,True,True,True
+019f6859-7def-7619-b0a7-a44ba8294725_a,286,above,6.170354207689261,4.5,9.0,False,F,9.0,first background is see-through,opaque,False,0.6,1.55411695185722,6.127748732371651,True,True,True
+019f9e25-698f-75be-bdd3-b2751872502d_a,38,above,7.10639445675931,4.5,11.0,False,F,11.0,first background is see-through,picture or gradient above,False,0.701961,2.653100065049228,,True,True,False
+019f9e25-698f-75be-bdd3-b2751872502d_a,65,above,6.6874252818057025,4.5,12.0,False,F,12.0,first background is see-through,opaque,False,0.701961,2.5004527929107034,6.821000867921908,True,True,True
+019f8939-99de-7149-9c87-19625bf9a8c9_a,297,above,8.586407634533353,4.5,12.0,False,F,12.0,first background is see-through,picture or gradient above,True,0.5,3.262735033128263,,True,True,False
+019f1fc1-63cb-7df7-bc94-387192a125fe_b,169,above,8.094939017715463,4.5,12.0,False,F,12.0,first background is see-through,opaque,False,0.8,4.114828617471052,8.106261216371266,True,True,True
+019f8916-1564-7f5c-b78d-9b2a8ffd50c6_a,117,above,8.054303703496847,3.0,24.0,False,F,24.0,first background is opaque,opaque,False,1.0,1.0846522755527466,1.0846519583071395,True,True,False
+019f805f-f85c-71a4-9e3a-4be827a3e260_a,57,above,9.328267841088115,4.5,14.0,False,F,14.0,first background is see-through,opaque,False,0.05,1.9329471415049184,9.406602855946083,True,True,True
+019f8dc9-414a-7517-be62-12af8cb171b5_a,113,above,7.362586600625461,4.5,16.0,False,F,16.0,first background is see-through,opaque,False,0.02,2.628100162519145,7.431281725911888,True,True,True
+019fa02b-46ab-70b0-99ea-205ae2d6eba6_b,157,above,7.397207294601808,4.5,12.0,False,F,12.0,first background is see-through,opaque,False,0.2,1.3698096342376596,7.367048772924205,True,True,True
+019f9085-6614-75e4-9abe-14775cdfab0d_a,57,above,7.228313672230632,4.5,12.0,False,F,12.0,first background is see-through,opaque,False,0.65098,2.271226264217903,7.309582964198309,True,True,True
+019f5e30-1d9d-785b-a459-0eb7e0297bb0_b,160,above,6.850852968072612,4.5,14.0,True,F,14.0,first background is see-through,picture or gradient above,False,0.3,1.4231191535365642,,True,True,False
+019f5e30-1d9d-785b-a459-0eb7e0297bb0_b,309,above,6.535696068220119,4.5,14.0,False,F,14.0,first background is see-through,picture or gradient above,False,0.3,1.4231191535365642,,True,True,False
+019f5e30-1d9d-785b-a459-0eb7e0297bb0_b,380,above,11.837477728162847,4.5,12.0,True,F,12.0,first background is see-through,picture or gradient above,False,0.5,2.2977177741122063,,True,True,False
+019f8fad-1253-7dae-9e0d-2146da8b0c66_a,274,above,14.875162533518601,4.5,14.0,False,F,14.0,first background is see-through,opaque,False,0.6,4.171034592422079,15.411522840533303,True,True,True
+019f8fad-1253-7dae-9e0d-2146da8b0c66_a,283,above,15.441239445254412,4.5,14.0,False,F,14.0,first background is see-through,opaque,False,0.6,4.171034592422079,15.411522840533303,True,True,True
+019f91fa-959e-749d-8567-c6f852815036_b,150,above,11.005549301028866,4.5,14.0,False,F,14.0,first background is see-through,opaque,False,0.05,1.4843574508746438,11.112728650688492,True,True,True
+019f4600-0707-7dc3-a842-3bd98544696e_a,200,above,6.68942592090665,4.5,14.0,False,F,14.0,first background is see-through,opaque,False,0.0392157,2.6022084428796197,6.665346278638766,True,True,True
+019fa47a-ae63-7113-84bd-73f3a3eb37a9_b,61,above,6.947900595083612,4.5,10.0,False,F,10.0,first background is see-through,opaque,False,0.025,2.6295807594010867,6.933954351098834,True,True,True
+019f9b9e-12aa-75e1-9d43-14ab0c9e32de_b,183,above,7.796510387594916,4.5,12.0,False,F,12.0,first background is see-through,opaque,False,0.4,1.0986602833433787,7.8944133732697646,True,True,True
+019fa698-da95-73e0-9e4c-b77dc834b53d_a,23,above,13.12745957128975,4.5,10.0,False,F,10.0,first background is see-through,picture or gradient above,False,0.35,1.664817528423112,,True,True,False
+019fb40a-5102-76f8-be38-f81da0ba80e2_b,176,above,6.764815067971745,4.5,11.0,True,,,,,,,,,False,False,False
+019fa31f-c863-74de-9a18-359606d01c5c_b,26,above,10.398694286466183,4.5,14.0,False,,,,,,,,,False,False,False
+019f1ec9-e87b-707c-9382-c6be504a3717_b,49,above,8.3233747195744,4.5,10.0,False,F,10.0,first background is see-through,picture or gradient above,False,0.08,1.0,,True,True,False
+019f1ec9-e87b-707c-9382-c6be504a3717_b,128,above,8.790855454886398,4.5,10.0,True,F,10.0,first background is see-through,picture or gradient above,False,0.1,1.0,,True,True,False
+019fa8b9-83a6-782d-aef3-cecffc14935c_b,9,above,5.467150075149881,4.5,10.0,False,F,10.0,first background is see-through,opaque,True,0.05,2.9329697756822566,6.143298385028991,True,True,True
+019f5c38-813e-7c57-8759-d862285e71e3_b,406,above,9.899465676494495,4.5,11.0,False,,,,,,,,,False,False,False
+019faa21-7b54-7517-a50d-758fa404d603_a,133,above,7.127576532376425,4.5,12.0,False,F,12.0,first background is see-through,opaque,False,0.701961,2.6008199442419087,7.1081305087924065,True,True,True
+019f2435-0fb5-711c-b69f-7cb0584670f2_a,18,above,5.137617374431239,3.0,36.0,True,F,36.0,first background is see-through,opaque,False,0.6,1.259313326155666,5.120853996692911,True,True,True
+019f51aa-dd09-7ca7-af2c-0f352bd744ae_b,176,above,12.141000378816713,4.5,12.0,False,,,,,,,,,False,False,False
+019f7b99-9be9-72c7-b717-741560299518_b,622,above,9.73878695752505,4.5,12.0,False,F,12.0,first background is see-through,opaque,False,0.2,1.2572160377409751,9.867807833084711,True,True,True
+019f7b99-9be9-72c7-b717-741560299518_b,1083,above,6.42010769575585,4.5,12.0,False,F,12.0,first background is see-through,opaque,False,0.6,1.55411695185722,6.406942851654183,True,True,True
+019f6a66-482a-736d-bc7a-8d4a7690ff37_a,12,above,7.23902905049566,4.5,14.0,False,F,14.0,first background is opaque,opaque,True,1.0,1.0,1.0,True,True,False
+019f7ff6-7836-703e-ae88-1923da3ac5c7_b,9,above,7.554841930089434,4.5,14.0,False,F,14.0,first background is see-through,opaque,True,0.0712991,1.0,1.0,True,True,False
+019f8505-af50-7005-889b-df69e71ac3ba_b,119,above,6.752963592788604,4.5,14.0,False,,,,,,,,,False,False,False
+019f7721-5ca2-789a-91fd-d3288d3400a2_b,88,above,17.313464814409073,4.5,16.0,True,F,16.0,first background is see-through,picture or gradient above,False,0.2,1.484172929855854,,True,True,False
+019f4bd1-39f1-7367-9f8e-cf7e4a70fea0_a,290,above,12.688292682822363,4.5,12.0,True,F,12.0,first background is see-through,opaque,False,0.05,1.4843574508746438,12.743603042421674,True,True,True
+019f8910-08ea-785f-8bb9-c1e548655b5a_b,220,above,6.772416268265834,4.5,12.0,False,F,12.0,first background is see-through,opaque,False,0.03,2.628100162519145,6.778425006619897,True,True,True
+019f6f29-579f-7b0d-a89c-4ff970b34562_b,17,above,17.40052057097491,4.5,13.0,False,F,13.0,first background is see-through,opaque,False,0.025,1.090676992112297,17.378279250539087,True,True,True
+019fb955-d56e-7bdf-8054-d4c628c98cb6_b,165,above,8.611894147875976,4.5,11.0,False,F,11.0,first background is see-through,picture or gradient above,False,0.015,1.9065465784598405,,True,True,False
+019fa68a-3c6a-741d-a0fc-3b3194507708_b,2,above,7.1819129615709105,4.5,18.0,True,F,18.0,first background is see-through,opaque,True,0.6,4.323986154343544,15.81440180933504,True,True,True
+019f6e18-2dd8-7ece-b2e1-020945bd870e_a,293,above,7.130169637204472,4.5,12.0,True,F,12.0,first background is see-through,opaque,True,0.6,1.7813173574991135,7.186568268020916,True,True,True
+019f6529-8283-7ece-b65b-ea6a9d0f0df9_a,294,above,7.054606776765381,4.5,12.0,False,,,,,,,,,False,False,False
+019f6f25-c18c-72e5-ae27-bdf33e9126db_b,13,above,7.01455132282697,4.5,13.0,False,F,13.0,first background is see-through,opaque,False,0.7,2.4984430835521256,7.026191129627563,True,True,True
+019f646e-ce05-7854-b080-97cdbab07483_a,163,above,7.388445831374615,4.5,14.0,False,,,,,,,,,False,False,False
+019f646e-ce05-7854-b080-97cdbab07483_a,249,above,11.963206550715379,4.5,14.0,False,,,,,,,,,False,False,False
+019f646e-ce05-7854-b080-97cdbab07483_a,326,above,13.173690195870222,4.5,14.0,False,,,,,,,,,False,False,False
+019f646e-ce05-7854-b080-97cdbab07483_a,338,above,19.582601328507188,4.5,20.0,False,,,,,,,,,False,False,False
+019f5fbf-2200-72e6-a4fd-6146465f4524_a,122,above,5.226573511293428,4.5,14.0,False,F,14.0,first background is see-through,picture or gradient above,False,0.2,2.069556431148823,,True,True,False
+019fa034-8fc3-7646-9d6e-a5a5dab4f9b6_a,298,above,7.478286478977215,4.5,14.72,False,,,,,,,,,False,False,False
+019fa4fa-d573-748d-9f18-5ad887645f81_b,237,above,10.437704891832034,4.5,12.0,True,,,,,,,,,False,False,False
+019fa4fa-d573-748d-9f18-5ad887645f81_b,263,above,7.1769721332930665,4.5,14.0,True,,,,,,,,,False,False,False
+019fa4fa-d573-748d-9f18-5ad887645f81_b,341,above,7.1769721332930665,4.5,18.0,False,,,,,,,,,False,False,False
+019f5466-4923-7b5f-a759-111675c3f872_b,623,above,6.348128754155444,4.5,12.0,False,F,12.0,first background is see-through,opaque,False,0.05,2.6022084428796197,6.59240821944361,True,True,True
+019fa2d1-d6b7-7515-84bf-e8b59ad2dc97_a,371,above,11.546176125848607,4.5,12.0,False,F,12.0,first background is see-through,opaque,False,0.6,3.1538767390449487,11.569591661969485,True,True,True
+019f526d-e6ae-715f-aec1-d506ff104691_b,46,above,6.509674280491979,4.5,12.0,False,F,12.0,first background is see-through,opaque,False,0.4,1.0744240929000268,6.5096756907283115,True,True,True
+019f526d-e6ae-715f-aec1-d506ff104691_b,410,above,14.16126992034592,4.5,14.0,False,F,14.0,first background is see-through,opaque,False,0.4,2.024731730279287,14.161282288834618,True,True,True
+019f37e1-519a-7d4f-a6e9-aed873e63f27_a,69,above,6.811514807073292,4.5,14.0,False,F,14.0,first background is see-through,opaque,False,0.04,2.628100162519145,6.787719474276557,True,True,True
+019f9a42-c021-77c8-a390-f73db72f4859_a,352,above,8.314325934788235,4.5,10.0,True,F,10.0,first background is see-through,opaque,False,0.1,1.7556425470543504,8.37266641293077,True,True,True
+019f9a42-c021-77c8-a390-f73db72f4859_a,109,above,6.960174850442041,4.5,10.0,False,F,10.0,first background is see-through,opaque,False,0.701961,2.5154956309457863,7.068124860209936,True,True,True
+019f9a42-c021-77c8-a390-f73db72f4859_a,146,above,12.128611280985636,4.5,14.0,False,F,14.0,first background is see-through,opaque,False,0.701961,4.453761775918169,12.086151414373981,True,True,True
+019f9a42-c021-77c8-a390-f73db72f4859_a,397,above,7.492158775987822,4.5,12.0,False,F,12.0,first background is see-through,opaque,False,0.8,4.4257144602245795,7.520860862711366,True,True,True
+019f70e5-15fd-701a-a28d-1dda089f11a2_b,13,above,8.588160315348572,4.5,12.0,False,F,12.0,first background is see-through,opaque,False,0.05,1.4843574508746438,11.112728650688492,True,True,True
+019f951c-5b83-79c3-93ba-fa9019e61e92_b,90,above,5.543106056058748,4.5,10.0,False,F,10.0,first background is see-through,picture or gradient above,False,0.05,2.628100162519145,,True,True,False
+019f951c-5b83-79c3-93ba-fa9019e61e92_b,250,above,7.531965525410544,4.5,12.0,False,F,12.0,first background is see-through,opaque,False,0.8,4.4257144602245795,7.625227002496527,True,True,True
+019f6cb1-ae7e-7f8f-8d23-058968562693_b,57,above,7.575777964812402,4.5,14.0,False,F,14.0,first background is see-through,opaque,True,0.8,4.4257144602245795,7.675303445210371,True,True,True
+019f9481-0eeb-7a90-a591-ebf26dc36f34_b,311,above,8.315836325714354,4.5,10.0,True,F,10.0,first background is see-through,opaque,True,0.2,1.5437831859831779,8.289769507222003,True,True,True
+019f9aba-385a-777f-b18a-e985614afd05_b,280,above,12.698644564351927,4.5,12.0,False,F,12.0,first background is see-through,opaque,False,0.6,3.1538767390449487,12.724038555349424,True,True,True
+019f5d51-58e9-7daf-80ad-89baac633477_a,178,above,13.960037627769113,4.5,10.0,False,F,10.0,first background is see-through,opaque,False,0.015,1.4086376588832148,13.984025803227732,True,True,True
+019fad0d-449e-7155-871f-68c31edd9689_b,244,above,12.513852110220114,4.5,14.0,False,F,14.0,first background is see-through,opaque,False,0.6,3.1538767390449487,12.724038555349424,True,True,True
+019fad0d-449e-7155-871f-68c31edd9689_b,258,above,7.436506890658457,4.5,11.0,False,F,11.0,first background is see-through,opaque,False,0.6,2.0538561268359614,7.489520190767775,True,True,True
+019fad0d-449e-7155-871f-68c31edd9689_b,291,above,7.420857466754249,4.5,11.0,False,F,11.0,first background is see-through,opaque,False,0.6,2.0538561268359614,7.489520190767775,True,True,True
+019fa844-f98c-7c76-902c-707279862715_a,302,above,7.589272534956753,4.5,12.0,False,,,,,,,,,False,False,False
+019f7b99-9be9-72c7-b717-741560299518_a,966,above,6.461943246205095,4.5,12.0,False,F,12.0,first background is see-through,opaque,False,0.6,1.55411695185722,6.450199230827217,True,True,True
+019f7b99-9be9-72c7-b717-741560299518_a,1311,above,10.152188324752291,4.5,12.0,False,F,12.0,first background is see-through,opaque,False,0.2,1.2399750300883559,10.245139869063582,True,True,True
+019f275b-3ccd-7351-8098-ea0242bf3b2d_b,6,above,12.661312107662047,3.0,20.0,True,F,20.0,gradient on the element itself,own picture or gradient,True,,1.0963015527025515,,True,True,False
+019fb0b6-8edf-7035-a46b-015cb57883c1_a,523,above,15.216943231791376,4.5,12.0,False,F,12.0,first background is see-through,opaque,False,0.4,2.027211310087486,15.193102592242468,True,True,True
+019fb61b-f8d5-7ffa-89cb-79bfb04b0174_b,91,above,15.76380571725501,3.0,30.0,True,F,30.0,gradient on the element itself,own picture or gradient,False,,1.0963015527025515,,True,True,False
+019fa36d-87ef-7b35-bae6-eabff06cc568_b,118,above,7.1769721332930665,4.5,11.0,False,F,11.0,first background is see-through,opaque,False,0.6,1.7813173574991135,7.1865683447715885,True,True,True
+019fa36d-87ef-7b35-bae6-eabff06cc568_b,133,above,7.1769721332930665,4.5,12.0,False,F,12.0,first background is see-through,opaque,False,0.6,1.7813173574991135,7.1865683447715885,True,True,True
+019f288f-3f06-71f9-9dfa-ad17beba24b7_a,60,above,7.213745139052268,4.5,14.0,False,F,14.0,first background is see-through,opaque,False,0.7,3.005129287142624,7.547476934749604,True,True,True
+019f8e30-3fd4-741f-b526-51ffbe1a1c41_a,47,above,6.6090781282272015,4.5,14.0,False,F,14.0,first background is see-through,opaque,False,0.6,1.5990992631757006,6.667814201200122,True,True,True
+019f9365-aa6a-7247-a75f-15ea1db2c40c_b,26,above,16.677535495162516,4.5,15.0,False,,,,,,,,,False,False,False
+019f9f7d-c972-7cca-8e52-840b50b2f098_a,253,above,12.515909132004818,4.5,18.0,True,,,,,,,,,False,False,False
+019f9f7d-c972-7cca-8e52-840b50b2f098_a,283,above,7.015654107321198,4.5,14.0,False,,,,,,,,,False,False,False
+019f9f7d-c972-7cca-8e52-840b50b2f098_a,220,above,15.091737508344178,4.5,14.0,False,,,,,,,,,False,False,False
+019f8310-4837-70a9-8186-a72f88fa0391_a,63,above,17.852921943736902,4.5,20.0,False,F,20.0,first background is see-through,picture or gradient above,False,0.03,1.0551785158121827,,True,True,False
+019f7fff-390f-7c46-af22-ea2abe55ab86_b,116,above,7.281225352122244,4.5,14.0,True,F,14.0,first background is see-through,opaque,False,0.4,1.021691538293661,7.358545515153739,True,True,True
+019f515d-2607-74a3-90b5-ae3d3940e871_b,205,above,7.095611271284992,4.5,12.0,False,,,,,,,,,False,False,False
+019f420c-8774-7d0b-9f54-4a3fe8a3b76a_b,252,above,5.729497576366239,4.5,10.0,True,F,10.0,first background is see-through,opaque,False,0.6,1.3973295677878115,5.753256195595623,True,True,True
+019f2bf2-9de1-7025-8de4-fd0a91cd22df_a,272,above,12.458684423182904,4.5,12.0,False,F,12.0,first background is see-through,opaque,True,0.6,3.1538767390449487,12.724038555349424,True,True,True
+019f2711-1031-7ab0-bd27-0bbafe9cb395_a,96,above,9.742757653919007,4.5,14.0,False,F,14.0,first background is see-through,opaque,False,0.65098,3.073650976275249,9.761238954507672,True,True,True
+019f4ac3-999e-7b4b-910b-1bcbecaa02c1_b,376,above,5.481067298003652,4.5,9.0,True,F,9.0,first background is see-through,opaque,False,0.2,1.601562195170356,6.7060641250766935,True,True,True
+019f6818-c2a1-7e90-8d7a-1ed965afad38_b,144,above,8.626230412895403,4.5,10.0,False,F,10.0,first background is see-through,opaque,False,0.1,1.7661262199597367,8.591109776000373,True,True,True
+019f6818-c2a1-7e90-8d7a-1ed965afad38_b,248,above,7.1769721332930665,4.5,11.0,False,F,11.0,first background is see-through,opaque,False,0.6,1.7813173574991135,7.1865683447715885,True,True,True
+019fa3bf-34d9-7a94-a4fb-3d9098721347_b,158,above,7.015654107321198,4.5,12.0,True,F,12.0,first background is see-through,opaque,False,0.8,3.6423778949839125,6.995992647731902,True,True,True
+019f5d50-e1ae-7c69-94c2-4a0efe218dd2_b,5,above,7.65639542867917,4.5,15.0,False,,,,,,,,,False,False,False
+019f8247-da04-7aad-a16c-ae06e9f301a0_b,37,above,7.466204909201296,4.5,12.0,False,F,12.0,first background is see-through,picture or gradient above,False,0.2,1.3698096342376596,,True,True,False
+019f7573-dd0c-7f1a-bb9f-e6cc235eb3df_a,24,above,6.132826451551533,4.5,12.0,False,F,12.0,first background is see-through,picture or gradient above,False,0.2,1.427169955978224,,True,True,False
+019f27fa-fc58-7979-84a2-daab407a06e2_a,61,above,9.868967139526994,4.5,12.0,False,F,12.0,first background is see-through,picture or gradient above,False,0.701961,3.6956670420569453,,True,True,False
+019fae2e-e4cd-71f7-8370-8cb79f9f3ec2_a,472,above,7.384170116274262,4.5,14.0,False,,,,,,,,,False,False,False
+019f7138-3a43-7a8d-8a46-f81424a091ef_a,0,above,12.771440507657319,4.5,14.0,False,F,14.0,first background is see-through,opaque,False,0.45098,2.175391702011012,12.81178837807158,True,True,True
+019f97d1-cb67-750f-bf8a-40ac512447b7_b,170,above,4.632725446771434,4.5,14.0,False,F,14.0,first background is see-through,opaque,False,0.1,2.1663510639518018,4.637796319940749,True,True,True
+019f2438-d024-76cc-9853-a2e75496862e_b,301,above,12.543251977045943,4.5,12.0,False,,,,,,,,,False,False,False
+019f9594-e443-74db-bcec-c54fa8b8c13b_a,7,above,6.038146717782097,4.5,12.0,False,F,12.0,first background is see-through,opaque,True,0.05,2.628100162519145,6.133563627207551,True,True,True
+019f9594-e443-74db-bcec-c54fa8b8c13b_a,234,above,6.980010530053312,4.5,11.0,False,F,11.0,first background is see-through,opaque,False,0.6,1.7813173574991135,6.997116777843323,True,True,True
+019f9594-e443-74db-bcec-c54fa8b8c13b_a,262,above,6.980010530053312,4.5,11.0,False,F,11.0,first background is see-through,opaque,False,0.6,1.7813173574991135,6.997116777843323,True,True,True
+019f5d26-3fb3-7da4-a421-f457ec2a756c_a,97,above,6.93002898435989,4.5,14.0,False,F,14.0,first background is see-through,opaque,False,0.0392157,2.6022084428796197,7.080372766772143,True,True,True
+019f69f1-26d5-7242-8e12-fdfa3a22e78d_a,20,above,7.323432127207411,4.5,14.0,False,F,14.0,first background is see-through,opaque,False,0.65098,2.280435777598066,7.60334279624369,True,True,True
+019f5561-7375-751c-aa7e-c045a8553839_a,19,above,14.463379638926709,4.5,12.0,False,F,12.0,first background is see-through,opaque,False,0.05,1.23182120683774,14.477050043646837,True,True,True
+019f92c9-f7e2-7436-ab45-b0d6a03d9d57_a,8,above,8.668642075481364,4.5,12.0,False,F,12.0,first background is see-through,opaque,False,0.721569,4.099346355268826,8.77885763289333,True,True,True
+019f6049-8e37-7131-988c-d95c16aba112_b,220,above,11.399290191606571,4.5,14.0,False,,,,,,,,,False,False,False
+019f9a61-181a-70c5-8fc9-8da95dd10653_b,174,above,12.287741933774328,4.5,16.0,False,F,16.0,first background is see-through,opaque,False,0.05,1.4719294619803027,12.362084141733389,True,True,True
+019fb89f-1c16-7a33-ae2e-31aa9171f5f5_a,144,above,14.74598567470221,4.5,14.0,True,F,14.0,first background is see-through,opaque,False,0.6,3.679066036767925,14.756697846782536,True,True,True
+019fb9d6-265c-72e4-a413-ecc19f49191f_a,123,above,7.543175510304066,4.5,15.0,False,F,15.0,first background is see-through,opaque,False,0.02,2.599714330052422,7.544798393354203,True,True,True
+019f1d47-2963-74bf-9473-f8b3ad4dfdd7_a,368,above,7.111269269685452,4.5,12.0,False,F,12.0,first background is see-through,opaque,False,0.1,1.9728245113744034,7.575942415639172,True,True,True
+019f6cb5-9a87-7d90-8f42-c15802cb16b8_a,251,above,5.07184321751333,4.5,12.0,True,,,,,,,,,False,False,False
+019f8d99-02e8-72d1-90b5-02eae5a1a683_b,225,above,7.352779820047328,4.5,12.0,True,F,12.0,first background is see-through,opaque,False,0.6,1.8024143662082166,7.320688425356258,True,True,True
+019fb792-af45-7f9b-9aaa-fa547fd7c182_b,133,above,6.887637879687602,4.5,12.0,False,F,12.0,first background is see-through,opaque,False,0.045,2.628100162519145,6.888531323261521,True,True,True
+019fb792-af45-7f9b-9aaa-fa547fd7c182_b,196,above,16.535988097635666,4.5,14.0,True,F,14.0,first background is see-through,opaque,False,0.045,1.0963015527025515,16.513476830853065,True,True,True
+019f758c-6a92-762f-bb61-4a6c0330571e_a,20,above,9.138747047449922,4.5,11.0,True,F,11.0,first background is see-through,picture or gradient above,True,0.65098,3.911174319269842,,True,True,False
+019f23e6-2c61-7219-96cd-c06f18db30f7_b,29,above,10.516823560530938,4.5,9.0,True,F,9.0,first background is see-through,opaque,True,0.4,2.849027755287037,10.464276803454498,True,True,True
+019f6833-69ab-7018-9217-fa303757cbc0_b,26,above,5.404548321910411,4.5,12.0,True,F,12.0,first background is see-through,opaque,True,0.14902,2.369193567946207,5.60692211828964,True,True,True
+019f6c5e-5931-71b8-8a27-eaf5d0c211c9_b,37,above,5.983405187210386,4.5,14.0,False,F,14.0,first background is see-through,picture or gradient above,False,0.5,1.1614455723193968,,True,True,False
+019fae2f-56c4-74cc-bb45-21fd32f47764_a,19,above,4.904148272065,4.5,14.0,False,,,,,,,,,False,False,False
+019f4d12-8f87-7d15-b79b-323162756388_b,142,above,16.192574381006803,4.5,16.0,True,F,16.0,first background is see-through,opaque,False,0.6,4.183912069507432,16.230818755801653,True,True,True
+019f7395-baa8-7f46-9627-880f12592bbb_b,326,above,8.882037796591234,4.5,10.0,True,,,,,,,,,False,False,False
+019fb908-1dcd-759c-9ffe-74991264826c_b,27,above,20.194618084338785,4.5,12.0,False,F,12.0,first background is see-through,opaque,False,0.501961,3.839152878539549,20.614042229617596,True,True,True
+019fb908-1dcd-759c-9ffe-74991264826c_b,187,above,19.912104990502506,4.5,20.0,False,F,20.0,first background is see-through,opaque,False,0.4,2.7120317074963944,20.543835619106503,True,True,True
+019fa390-3cba-74cf-8072-85e2daccb9b2_a,59,above,17.324414697081675,4.5,14.0,False,,,,,,,,,False,False,False
+019fa390-3cba-74cf-8072-85e2daccb9b2_a,145,above,17.324414697081675,3.0,33.6,False,,,,,,,,,False,False,False
+019fb772-ee10-7b92-863b-0a8a8ee026ba_a,14,above,5.96497972767795,4.5,16.0,False,F,16.0,first background is see-through,picture or gradient above,False,0.045,1.0,,True,True,False
+019fa02c-170b-78a7-976e-6b29e3bdd135_a,1625,above,10.841518366271451,4.5,11.0,False,F,11.0,first background is see-through,opaque,False,0.6,2.7516114877471316,10.84936612130258,True,True,True
+019fa02c-170b-78a7-976e-6b29e3bdd135_a,1746,above,10.841518366271451,4.5,11.0,False,F,11.0,first background is see-through,opaque,False,0.6,2.7516114877471316,10.84936612130258,True,True,True
+019f7087-8820-7232-931a-872e462e8783_a,122,above,8.010462488273763,4.5,14.0,True,F,14.0,first background is see-through,picture or gradient above,False,0.3,1.0951928904068133,,True,True,False
+019fa90b-cb79-7f03-9479-d7db623f15bb_a,46,above,5.574746525968882,4.5,12.0,True,F,12.0,first background is see-through,opaque,False,0.0392157,3.119526805160439,5.633798736302986,True,True,True
+019f9b0e-c842-741a-b89c-a225032b2fe6_a,229,above,8.110904713351168,4.5,11.0,True,,,,,,,,,False,False,False
+019f2d69-4307-75c1-a850-568c1b117067_a,9,above,5.525082151227275,4.5,16.0,False,F,16.0,first background is see-through,picture or gradient above,False,0.05,1.0,,True,True,False
+019f6731-3e6f-70ba-870e-8ab6af60725a_b,220,above,7.52280672618585,4.5,12.0,True,F,12.0,first background is see-through,opaque,False,0.8,4.4257144602245795,7.535515859973955,True,True,True
+019fb9ec-7b9c-73a9-9921-bd870fc46441_b,389,above,8.143882307503423,4.5,14.0,False,F,14.0,first background is see-through,opaque,False,0.6,2.695623504024555,8.364015819890275,True,True,True
+019f6ec4-6dcc-7176-88fa-096cc3be0dc8_b,135,above,7.604176864472696,4.5,12.0,False,,,,,,,,,False,False,False
+019f6ec4-6dcc-7176-88fa-096cc3be0dc8_b,88,above,13.667330395705045,4.5,12.0,False,,,,,,,,,False,False,False
+019f6a9f-6a8e-7b40-8997-ec3acdccb183_b,101,above,6.034055714327957,4.5,14.0,False,F,14.0,first background is see-through,opaque,False,0.6,1.7813173574991135,7.1865683447715885,True,True,True
+019f415a-09c2-7515-8835-0e167423fd0e_a,79,above,17.722558491638523,4.5,16.0,True,F,16.0,first background is see-through,opaque,False,0.5,3.410634498010555,17.794647515376646,True,True,True
+019f89e5-cf0f-72d8-a708-a40cff1b9f2b_a,66,above,4.670455826710058,4.5,12.0,False,F,12.0,first background is see-through,picture or gradient above,False,0.03,3.78725077145599,,True,True,False
+019f2649-ef41-7c53-80d3-4aa331570453_b,260,above,7.015654107321198,4.5,11.0,False,F,11.0,first background is see-through,opaque,False,0.8,3.6423778949839125,6.995992647731902,True,True,True
+019fad02-f05a-7f3d-9b41-afeae7eb5c08_a,124,above,4.906355875982315,4.5,10.0,False,F,10.0,first background is see-through,opaque,False,0.1,2.5092806494607984,4.86526244912572,True,True,True
+019fa2c7-9aa0-70b3-9514-736907d894c0_b,94,above,9.277148722466402,4.5,13.0,False,F,13.0,first background is see-through,opaque,True,0.45,3.0438993108255445,16.748245787912346,True,True,True
+019f930e-04f9-761d-b2cf-74e45fe2fca6_a,82,above,17.650811445360382,4.5,14.0,False,F,14.0,first background is see-through,opaque,False,0.0313726,1.060056183719985,17.69632712768632,True,True,True
+019f9108-6183-7065-8109-88aa00b76033_a,2,above,12.65825810357421,4.5,12.0,False,F,12.0,first background is see-through,opaque,False,0.05,1.4087546006260385,13.210340183328078,True,True,True
+019f6a62-1566-7748-846a-68dd023b2812_b,83,above,15.291281809352945,4.5,14.0,False,F,14.0,first background is see-through,opaque,False,0.0431373,1.1390427989623089,15.8153977082048,True,True,True
+019f6a62-1566-7748-846a-68dd023b2812_b,126,above,9.121530339306052,4.5,14.0,False,F,14.0,first background is see-through,opaque,False,0.0431373,1.1019516187731788,9.38613751724585,True,True,True
+019f5ee3-2cf5-7a17-9aab-27b08fa24b48_b,27,below,2.6183962326143675,4.5,12.0,False,F,12.0,first background is see-through,picture or gradient above,False,0.1,1.0,,True,True,False
+019f5ee3-2cf5-7a17-9aab-27b08fa24b48_b,4,below,1.9101485747746991,4.5,12.0,False,F,12.0,first background is opaque,opaque,False,1.0,1.9101485747746991,1.9141441381451116,True,True,False
+019fa049-66b1-73c4-8a16-861fbb9a41a1_a,206,below,3.742793884234353,4.5,14.0,False,F,14.0,first background is opaque,opaque,False,1.0,3.740560866087163,3.7435193441290258,True,True,False
+019f6c34-5c89-7ff2-ad64-31abc66cae32_a,67,below,2.0598397779990063,4.5,12.0,True,F,12.0,first background is see-through,opaque,True,1.0,3.8522845996162043,3.8703980851379094,True,True,False
+019f37a2-3e13-7cf7-9526-435b1919a14e_b,67,below,4.371431270299137,4.5,10.0,True,F,10.0,first background is see-through,opaque,False,0.1,3.3144373724999867,4.365804220897,True,True,False
+019f2db0-46b5-79c1-aa36-2833581970d2_b,218,below,2.133872229057946,4.5,12.0,False,F,12.0,first background is see-through,opaque,False,0.18,2.133873430723432,2.1400001473482395,True,True,False
+019f2391-a1b4-77bf-b46b-fcb19243a0c6_b,35,below,2.4896676501012487,4.5,10.0,False,F,10.0,first background is opaque,opaque,False,1.0,2.490090084085671,2.492951735323905,True,True,False
+019f3200-4c12-7a26-a5e8-d193407d213e_b,68,below,4.054136293795218,4.5,10.0,False,,,,,,,,,False,False,False
+019fa3ae-1a82-7c8f-a979-8dac92169cb5_b,93,below,3.8441750375583728,4.5,12.0,True,F,12.0,first background is opaque,opaque,False,1.0,3.8381515979155654,3.836433559729007,True,True,False
+019f741f-9926-77e0-aa2d-919ee16d1ffb_b,14,below,4.092091233741367,4.5,13.0,False,F,13.0,first background is opaque,opaque,False,1.0,4.09209606791792,4.087450744153789,True,True,False
+019fac67-6066-7cb6-8135-18bbe99f0378_b,0,below,2.9945952098481006,4.5,9.0,False,F,9.0,first background is opaque,opaque,False,1.0,2.994597110290747,2.9945975563634417,True,True,False
+019f4bb9-a335-7a28-b287-a9b6a466867e_a,181,below,4.231140196528284,4.5,11.0,False,F,11.0,first background is opaque,opaque,False,1.0,4.228615822188049,4.231646529640628,True,True,False
+019fa02c-170b-78a7-976e-6b29e3bdd135_b,181,below,3.9623368757256414,4.5,11.0,False,F,11.0,first background is see-through,opaque,False,0.6,1.0182276356303437,3.962190755170098,True,True,False
+019fb431-b25b-7a6d-82b2-d58b524c9eae_b,157,below,3.467983418725557,4.5,14.0,False,F,14.0,first background is opaque,opaque,False,1.0,3.479033035708302,3.4763382167215373,True,True,False
+019fb8c0-1c0a-7362-8bb6-807e0da76cbc_b,3,below,3.742793884234353,4.5,12.0,False,F,12.0,first background is see-through,opaque,False,0.6,1.0182276356303437,3.7435193441290258,True,True,False
+019fa3fb-500a-79f7-b583-9136b4e0b80f_b,8,below,2.6301410763976873,4.5,11.0,False,F,11.0,first background is opaque,opaque,False,1.0,2.628100162519145,2.628100162519145,True,True,False
+019fac49-d671-780c-a375-53fd8b282622_a,28,below,4.466894269549531,4.5,12.0,True,F,12.0,first background is opaque,opaque,False,1.0,4.466894269549531,4.466895185910688,True,True,False
+019f2cba-2e93-7805-ac6e-86174c1d88b5_a,47,below,3.742793884234353,4.5,11.0,False,F,11.0,first background is opaque,opaque,False,1.0,3.740560866087163,3.7435193441290258,True,True,False
+019f5f58-e2b0-7244-b6a3-a304d3d4b1bc_b,23,below,4.3875685332773395,4.5,12.0,False,F,12.0,first background is opaque,opaque,False,1.0,4.406588293301162,4.408194598559607,True,True,False
+019f3760-4eda-7c66-9f90-3ac2734212f1_a,89,below,3.653219070031898,4.5,12.0,False,,,,,,,,,False,False,False
+019f3760-4eda-7c66-9f90-3ac2734212f1_a,107,below,3.653219070031898,4.5,12.0,False,,,,,,,,,False,False,False
+019f61db-5ab4-7884-aa08-d95fff78a99a_a,96,below,3.9877979477170222,4.5,8.0,True,F,8.0,first background is opaque,opaque,False,1.0,4.008329074764795,4.008329958197426,True,True,False
+019fb8f5-aecb-70b8-a107-56f269550f5c_a,26,below,2.6301410763976873,4.5,11.0,False,F,11.0,first background is opaque,opaque,False,1.0,2.628100162519145,2.628100162519145,True,True,False
+019f8939-99de-7149-9c87-19625bf9a8c9_a,224,below,2.1618284094517595,4.5,12.0,False,F,12.0,first background is see-through,picture or gradient above,False,0.3,1.1697169600747266,,True,True,False
+019f706b-0507-750f-af41-f4454b24f7f1_b,162,below,2.6400924134591026,4.5,10.0,False,,,,,,,,,False,False,False
+019f6813-9da1-74a3-b586-4b97fa71759f_b,16,below,4.09153656960676,4.5,14.0,False,F,14.0,first background is opaque,opaque,False,1.0,4.090728686703501,4.090728627317187,True,True,False
+019f9085-6614-75e4-9abe-14775cdfab0d_a,111,below,4.038247151841002,4.5,11.0,False,F,11.0,first background is see-through,opaque,False,0.65098,1.25220150637414,4.026023687453093,True,True,False
+019f5dae-099f-7605-90f7-80bd2cc60905_a,5,below,3.8043082639706642,4.5,12.0,True,F,12.0,first background is see-through,opaque,False,0.05,1.0,3.8037955593176376,True,True,False
+019f4a35-8b51-70e0-bfbf-7ea806bc5127_a,145,below,3.2112343381745676,4.5,10.0,False,F,10.0,first background is see-through,opaque,False,0.5,3.3410175561915776,3.2325661646664843,True,True,False
+019fb40a-5102-76f8-be38-f81da0ba80e2_b,3,below,4.349484648405102,4.5,12.0,True,,,,,,,,,False,False,False
+019fb72f-0aeb-7d14-8271-2c8eb7c6cf6b_a,34,below,2.601766988456806,4.5,12.0,False,F,12.0,first background is opaque,opaque,False,1.0,2.6022084428796197,2.6022084428796197,True,True,False
+019f4cf7-bdee-7b66-9459-8c12f6330cfc_a,71,below,3.683376951699176,4.5,11.52,True,,,,,,,,,False,False,False
+019f7c42-2c2c-74ef-9d10-485ba6c447b2_a,61,below,3.9195353420854397,4.5,14.0,False,F,14.0,first background is see-through,opaque,False,0.4,1.9157478168746542,3.964986134466137,True,True,False
+019fb9b1-8240-7efd-865d-1f4da38340ba_a,271,below,1.353642000417519,3.0,24.0,True,F,24.0,first background is opaque,opaque,False,1.0,1.3567009380686856,1.356700937682527,True,True,False
+019f47f9-1e00-76f6-b6bc-0ae3894a7c4d_b,169,below,2.682989063002188,4.5,12.0,False,F,12.0,first background is see-through,opaque,False,0.03,1.0,2.6868992520986663,True,True,False
+019f5c52-f69c-7da1-9f2c-f2ce8c82f6d8_a,58,below,4.299546256861354,4.5,14.0,False,,,,,,,,,False,False,False
+019f6ed7-5eb2-7331-966d-3ae1ef46af47_a,45,below,2.6685755746080457,4.5,10.0,False,F,10.0,first background is opaque,opaque,False,1.0,2.6685738527088043,2.6685738527088043,True,True,False
+019f8e75-7a20-7be2-8220-142f4cd822fd_b,60,below,2.5852415452443926,4.5,12.0,False,F,12.0,first background is opaque,opaque,False,1.0,2.5894607438286226,2.5894607438286226,True,True,False
+019f83e9-c528-7704-b54a-4fb325691db8_b,198,below,3.4044103768446146,4.5,9.0,False,F,9.0,first background is see-through,opaque,True,0.2,2.6892144017117574,3.417716846642623,True,True,False
+019fa3fb-500a-79f7-b583-9136b4e0b80f_a,4,below,3.467983418725557,4.5,12.0,False,F,12.0,first background is opaque,opaque,False,1.0,3.479033035708302,3.4763382167215373,True,True,False
+019f75aa-79b9-7f20-a37d-188aa9dd712d_b,154,below,4.182902794052663,4.5,9.28,False,F,9.28,first background is opaque,opaque,False,1.0,4.182898630956485,4.1828970712077505,True,True,False
+019f95fc-dbc1-7f66-815f-e4aa5bd5e2c2_b,31,below,3.2491622267373015,4.5,12.0,False,,,,,,,,,False,False,False
+019f95fc-dbc1-7f66-815f-e4aa5bd5e2c2_b,48,below,3.5595130905908228,4.5,12.0,True,,,,,,,,,False,False,False
+019f9c8d-6687-7778-9f27-4735f9806261_a,47,below,2.6301410763976873,4.5,11.0,False,F,11.0,first background is opaque,opaque,False,1.0,2.628100162519145,2.628100162519145,True,True,False
+019fa9b5-72f8-7aac-b41a-23eee898ab6e_b,382,below,3.6573664310763587,4.5,13.0,False,,,,,,,,,False,False,False
+019fb727-a5df-74f3-b132-f9c542923855_a,69,below,2.0695713800432216,4.5,14.0,False,F,14.0,first background is opaque,opaque,False,1.0,2.069572252552193,2.069572252552193,True,True,False
+019f7a29-ffbd-7303-a849-c3530eae8966_b,36,below,4.2243560478852595,4.5,12.0,False,F,12.0,first background is see-through,opaque,True,0.5,2.7311833629753117,14.079828823772988,True,True,True
+019f82c7-dc3e-78b0-a193-82f1fa2e9266_a,55,below,4.360401627538955,4.5,12.0,False,F,12.0,first background is opaque,opaque,False,1.0,4.356017964735429,4.362117281760376,True,True,False
+019f6a82-c15f-7ae6-acad-50e62c1acdc8_b,25,below,2.6389008309194972,4.5,7.0,False,F,7.0,first background is opaque,opaque,False,1.0,2.6389014385415295,2.6388996971793315,True,True,False
+019fa2d1-d6b7-7515-84bf-e8b59ad2dc97_a,4,below,3.7873569143327113,4.5,11.0,False,F,11.0,first background is see-through,opaque,False,0.9,2.8402197001819083,3.801299941673746,True,True,False
+019f7283-9e1a-7abb-b732-52d4cba6736c_b,60,below,2.6301410763976873,4.5,11.0,False,F,11.0,first background is opaque,opaque,False,1.0,2.628100162519145,2.628100162519145,True,True,False
+019fa028-a8bd-7e16-8d8c-41d476dbee6e_b,290,below,4.183503073272305,4.5,12.0,True,F,12.0,first background is see-through,opaque,False,1.0,3.5558900691336985,3.241080819748704,True,True,False
+019f6786-30ff-74cc-9667-7ab58ec9ccbb_b,9,below,3.9384797145348327,4.5,12.0,False,F,12.0,first background is see-through,picture or gradient above,False,0.1,2.738753087469526,,True,True,False
+019f763b-0e1b-7392-9915-ec7bb573e4d6_a,123,below,4.348602476883845,4.5,12.0,True,,,,,,,,,False,False,False
+019f2159-a93d-743b-aeb8-057a46c72f78_b,175,below,2.657831262941893,4.5,13.0,False,F,13.0,first background is opaque,opaque,True,1.0,2.665111007632335,2.6670211295569612,True,True,False
+019f340d-cf6c-7e90-8ed8-30f1faa84b94_a,35,below,2.887538574585411,4.5,12.0,False,F,12.0,first background is opaque,opaque,False,1.0,2.887538574585411,2.8916085598017176,True,True,False
+019f6972-b220-7e60-a25e-8ac400092ecc_a,296,below,2.6301410763976873,4.5,12.0,False,F,12.0,first background is opaque,opaque,False,1.0,2.628100162519145,2.628100162519145,True,True,False
+019f86c2-c4b5-79ec-a256-85baa2559a2f_a,80,below,3.761657939235185,4.5,14.0,False,F,14.0,first background is opaque,opaque,False,1.0,3.7616613584927627,3.7616579814280047,True,True,False
+019f4d12-8f87-7d15-b79b-323162756388_a,22,below,4.127350954888424,4.5,10.0,False,F,10.0,first background is opaque,opaque,False,1.0,4.1095364418295555,4.10900286406603,True,True,False
+019f1f2f-6929-7c49-a81a-a9be888e27c4_b,23,below,2.4736667598356172,4.5,10.0,True,F,10.0,first background is see-through,opaque,False,1.0,1.3011079843497313,1.5766322921541163,True,True,False
+019f9865-2573-73d1-8972-2bfd03e939df_b,281,below,3.7776679833385316,4.5,10.5,False,F,10.5,first background is see-through,opaque,False,0.025,1.0,3.824903529469604,True,True,False
+019fb0b6-8edf-7035-a46b-015cb57883c1_a,134,below,4.042596140562472,4.5,12.0,False,F,12.0,first background is see-through,opaque,False,0.4,1.8536865710367052,4.043068935059458,True,True,False
+019f6f64-3dd7-7253-9213-280a705ed709_b,22,below,2.849027755287037,4.5,11.0,False,F,11.0,first background is opaque,opaque,False,1.0,2.849027755287037,2.849027755287037,True,True,False
+019f2834-cacc-7445-ae65-2c8c925e9ccf_b,60,below,3.599698333197682,4.5,12.0,False,F,12.0,first background is opaque,opaque,True,1.0,3.5989302223268402,3.603066170336457,True,True,False
+019fae90-9a21-7b32-afc6-62faa0e5cf4c_b,58,below,2.562680131017784,4.5,12.0,False,F,12.0,first background is opaque,opaque,False,1.0,2.5626789256318276,2.5626776224444874,True,True,False
+019fae90-9a21-7b32-afc6-62faa0e5cf4c_b,166,below,2.770112332926077,4.5,12.0,False,F,12.0,first background is opaque,opaque,False,1.0,2.7701110299720075,2.7701110951263703,True,True,False
+019fae90-9a21-7b32-afc6-62faa0e5cf4c_b,527,below,3.7703450695993133,4.5,12.0,False,F,12.0,first background is see-through,opaque,False,0.12549,3.4002989073422323,3.7885426908036997,True,True,False
+019f657e-5d9b-7cee-bfcc-fc3088f1bb94_a,350,below,2.216636208953203,4.5,8.0,False,,,,,,,,,False,False,False
+019f5e89-574c-79e0-af8d-54ac087f479f_b,252,below,4.095043275200818,4.5,16.0,False,F,16.0,first background is see-through,picture or gradient above,False,0.05,1.0,,True,True,False
+019f70f8-cec9-7503-af1f-c64e18cc1a24_a,8,below,4.176527354479845,4.5,12.0,False,F,12.0,first background is see-through,opaque,True,0.7,1.5913476786745135,4.119620988019471,True,True,False
+019fb511-aa48-71ef-a5f1-96076e6847b5_a,140,below,4.282237567964279,4.5,7.0,True,,,,,,,,,False,False,False
+019fac44-993c-74b6-b458-3725bbf30b98_b,165,below,4.348602476883845,4.5,12.0,True,F,12.0,first background is opaque,opaque,True,1.0,4.351198480155395,4.348085382714435,True,True,False
+019f420c-8774-7d0b-9f54-4a3fe8a3b76a_b,121,below,4.132696498297608,4.5,10.0,True,F,10.0,first background is see-through,opaque,False,0.8,2.440041488241323,4.14609416364228,True,True,False
+019f7235-0c64-793d-884a-800763ae9313_a,122,below,2.6149807046958116,4.5,11.5,False,F,11.5,first background is opaque,opaque,False,1.0,2.621305335156174,2.621305335156174,True,True,False
+019fb93f-2a23-74e5-bd60-f8ba92fe9fcf_b,66,below,3.8620144194521013,4.5,11.0,False,F,11.0,first background is see-through,picture or gradient above,False,0.5,1.41659814101715,,True,True,False
+019f8563-5015-7a56-ac50-c4e6453f40d6_a,39,below,2.887538574585411,4.5,14.0,False,F,14.0,first background is opaque,opaque,False,1.0,2.8916085598017176,2.8916085598017176,True,True,False
+019f6f63-3b5b-7d38-97a5-5ae0f3a4bff3_a,0,below,2.6301410763976873,4.5,12.0,False,F,12.0,first background is opaque,opaque,False,1.0,2.628100162519145,2.628100162519145,True,True,False
+019f8eca-5c79-7932-8334-e9671af834a6_a,7,below,3.548772034551777,4.5,10.4,True,,,,,,,,,False,False,False
+019fb6f0-9c97-7591-a5c4-34ac65f4fdad_b,467,below,3.912469679202442,4.5,11.0,True,F,11.0,first background is opaque,opaque,False,1.0,3.9124702953447534,3.912472648854444,True,True,False
+019f6299-2146-7a8b-bc58-3d30331289c1_a,136,below,3.872689359007171,4.5,11.0,False,F,11.0,first background is opaque,opaque,False,1.0,3.870378842883502,3.8703784165409254,True,True,False
+019f8e83-1465-77a3-9f54-25385eab8771_a,32,below,2.5386279211376306,4.5,10.0,True,F,10.0,first background is see-through,opaque,False,0.7,2.5382492452998497,2.545590664074128,True,True,False
+019fa1dd-92d1-7ae3-9cd3-e4bdc7c8e104_b,3,below,3.8075296430448775,4.5,14.0,True,F,14.0,first background is opaque,opaque,False,1.0,3.8075296430448775,3.8199936849306257,True,True,False
+019fb311-b8eb-7f89-9e21-a9b94fbb9f61_a,378,below,3.219799382385487,4.5,12.0,False,,,,,,,,,False,False,False
+019faaf6-2c50-72ff-a9c2-ed28b70bc235_a,9,below,3.5448862152994005,4.5,12.0,False,F,12.0,first background is opaque,opaque,False,1.0,3.5448902218676004,3.5448902218676004,True,True,False
+019fad5c-a18b-7700-b8f3-cd9c23e205e8_b,5,below,3.7377153037923283,4.5,12.0,False,F,12.0,first background is opaque,opaque,False,1.0,3.740560866087163,3.7435193441290258,True,True,False
+019f8ed3-93b1-7127-97c3-5d9e65aea9d5_b,185,below,2.8613125105331765,4.5,10.0,True,F,10.0,first background is opaque,opaque,False,1.0,2.8916085598017176,2.8916085598017176,True,True,False
+019f7fdb-27a8-775e-bc1f-22fa5f76448e_a,34,below,2.622916413268822,4.5,10.0,False,F,10.0,first background is opaque,opaque,False,1.0,2.6295807594010867,2.6295807594010867,True,True,False
+019f991d-ffc9-7b4e-ae5b-c00b0a2c72cd_a,13,below,3.6779011537825332,4.5,12.0,False,F,12.0,first background is opaque,opaque,False,1.0,3.6779011537825332,3.677899778222312,True,True,False
+019f8ffa-7631-7592-8995-6c47a913e474_a,10,below,4.368230175380867,4.5,10.0,True,F,10.0,first background is opaque,opaque,True,1.0,4.368230175380867,4.368231447836558,True,True,False
+019fae90-9a21-7b32-afc6-62faa0e5cf4c_a,149,below,3.3402541385015687,4.5,14.0,False,F,14.0,first background is opaque,opaque,False,1.0,3.3252878116025153,3.3252874975744704,True,True,False
+019f68cf-f1f8-790a-8601-1a9d425919cc_b,194,below,1.578343039805432,3.0,64.0,False,F,64.0,first background is opaque,opaque,False,1.0,1.4748333585933113,1.4748333850736373,True,True,False
+019f4b80-9e82-7f13-8b81-e6b8353dc250_a,21,below,3.8316744959841738,4.5,14.0,False,,,,,,,,,False,False,False
+019faf45-c88a-77e0-a5d5-2190d3c3af1c_b,22,below,4.007110386872059,4.5,10.5,False,,,,,,,,,False,False,False
+019fa548-9bb2-7cc9-b361-73a4d432e0ef_b,77,below,4.091588023653724,4.5,11.0,False,F,11.0,first background is see-through,opaque,False,0.08,1.0,4.128316368365829,True,True,False
+019f9f58-1167-75bf-91d0-61481c339382_b,36,below,2.4736667598356172,4.5,11.0,True,F,11.0,first background is opaque,opaque,False,1.0,2.4736667598356172,2.4640858979911404,True,True,False
+019f9640-f79d-71f6-857e-be7a7a136482_a,147,below,2.6301410763976873,4.5,10.5,False,F,10.5,first background is opaque,opaque,False,1.0,2.628100162519145,2.628100162519145,True,True,False
+019f217c-9012-7016-88d9-a53763b8cf5c_b,20,below,2.5420286301972164,4.5,12.0,False,F,12.0,first background is see-through,opaque,False,0.6,1.8904302379345856,2.5302633982627376,True,True,False
+019f685f-9ca0-7a9a-84db-2600f19b35a1_a,130,below,4.373506982167805,4.5,12.0,False,F,12.0,first background is see-through,picture or gradient above,False,0.12,1.712013922302677,,True,True,False
+019fb48b-38a0-77ff-bf8b-5a31cfdef58b_b,438,below,2.2551544071358185,4.5,10.0,False,,,,,,,,,False,False,False
+019f95b6-aa1d-7d30-ad01-61ecb0ebc9e8_b,55,below,3.2477510582624687,4.5,17.0,False,F,17.0,first background is opaque,opaque,False,1.0,3.3079500347844335,3.3079506614138996,True,True,False

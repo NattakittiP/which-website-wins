@@ -1,0 +1,6 @@
+24 websites, 0 failed, 2179 text elements, 1806 measured in a group
+group: 1249 of 1258 have the class of the earlier single measurement (0.9928); below -> above 5, above -> below 3, not measured -> above 1
+single: 288 of 296 have the class of the earlier single measurement (0.9730); above -> not measured 5, below -> not measured 2, below -> above 1
+ratio against the earlier one: 1491 pairs, 0.8638 within 1%, median relative difference 0.0000
+repeated singly in the same load: 54 same class 54
+style sheet calculation: 1609 compared, same class 1604

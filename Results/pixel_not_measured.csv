@@ -1,0 +1,14 @@
+arm,verdict,why,..F,.F.,.FF,F..,F.F,FF.,FFF,PP-
+rgb,not measured,glyph ignores text colour,5,0,0,0,0,0,0,0
+rgb,not measured,no fully covered pixel,2,7,2,1,2,2,0,0
+rgb,not measured,no text of its own,1,0,1,0,0,0,0,0
+rgb,not measured,no visible glyph pixel,21,11,8,0,0,1,0,0
+rgb,not measured,picture changes,0,0,0,1,0,0,0,0
+rgb,not relocated,engine result differs in the new load,5,14,8,9,3,5,3,3
+rgb,not relocated,page or element missing,0,1,0,2,1,0,1,0
+scroll,not measured,glyph ignores text colour,4,0,0,0,0,0,1,1
+scroll,not measured,no fully covered pixel,3,5,5,2,2,7,1,2
+scroll,not measured,no text of its own,6,0,0,0,0,0,0,0
+scroll,not measured,no visible glyph pixel,16,7,4,2,2,0,0,5
+scroll,not relocated,engine result differs in the new load,1,8,11,4,3,5,5,2
+scroll,not relocated,page or element missing,0,1,1,2,0,2,0,0

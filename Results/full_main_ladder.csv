@@ -1,0 +1,55 @@
+battles,first,second,n,before,after,change,lo,hi,only_before,only_after,p,ties_first,ties_second,kind
+all,axe,ibm,816,116,78.0,-0.04656862745098039,-0.07178886599840108,-0.01955811536411259,82.0,44.0,0.0009052774630786406,,,
+all,axe,hcs,816,121,109.0,-0.014705882352941176,-0.036856170158753185,0.0073896186827221285,46.0,34.0,0.21851803947870374,,,
+all,ibm,hcs,816,65,141.0,0.09313725490196079,0.06578907301750112,0.12033946876070514,27.0,103.0,1.1837867653112194e-11,,,
+all,"axe, as shipped","ibm, as shipped",816,95,,,,,,,,190.0,438.0,contrast only
+all,"axe, as shipped","hcs, as shipped",816,85,,,,,,,,190.0,494.0,contrast only
+all,"axe, as shipped","alfa, as shipped",816,50,,,,,,,,190.0,620.0,contrast only
+all,"axe, as shipped","alfa, unknown rules removed",816,112,,,,,,,,190.0,125.0,contrast only
+all,"axe, as shipped","qualweb, as shipped",816,144,,,,,,,,190.0,73.0,contrast only
+all,"ibm, as shipped","hcs, as shipped",816,36,,,,,,,,438.0,494.0,contrast only
+all,"ibm, as shipped","alfa, as shipped",816,32,,,,,,,,438.0,620.0,contrast only
+all,"ibm, as shipped","alfa, unknown rules removed",816,121,,,,,,,,438.0,125.0,contrast only
+all,"ibm, as shipped","qualweb, as shipped",816,143,,,,,,,,438.0,73.0,contrast only
+all,"hcs, as shipped","alfa, as shipped",816,24,,,,,,,,494.0,620.0,contrast only
+all,"hcs, as shipped","alfa, unknown rules removed",816,93,,,,,,,,494.0,125.0,contrast only
+all,"hcs, as shipped","qualweb, as shipped",816,124,,,,,,,,494.0,73.0,contrast only
+all,"alfa, as shipped","alfa, unknown rules removed",816,64,,,,,,,,620.0,125.0,contrast only
+all,"alfa, as shipped","qualweb, as shipped",816,66,,,,,,,,620.0,73.0,contrast only
+all,"alfa, unknown rules removed","qualweb, as shipped",816,198,,,,,,,,125.0,73.0,contrast only
+all text not measured before,axe,ibm,718,105,69.0,-0.05013927576601671,-0.07778591352859135,-0.021213423331483256,75.0,39.0,0.0009591967698984279,,,
+all text not measured before,axe,hcs,718,110,98.0,-0.016713091922005572,-0.038998574220191685,0.005735184038500571,42.0,30.0,0.1945051658673991,,,
+all text not measured before,ibm,hcs,718,58,127.0,0.09610027855153204,0.06808436761229314,0.12781710666332818,25.0,94.0,1.341699446247938e-10,,,
+all text not measured before,"axe, as shipped","ibm, as shipped",718,86,,,,,,,,162.0,385.0,contrast only
+all text not measured before,"axe, as shipped","hcs, as shipped",718,76,,,,,,,,162.0,427.0,contrast only
+all text not measured before,"axe, as shipped","alfa, as shipped",718,45,,,,,,,,162.0,546.0,contrast only
+all text not measured before,"axe, as shipped","alfa, unknown rules removed",718,100,,,,,,,,162.0,110.0,contrast only
+all text not measured before,"axe, as shipped","qualweb, as shipped",718,128,,,,,,,,162.0,66.0,contrast only
+all text not measured before,"ibm, as shipped","hcs, as shipped",718,31,,,,,,,,385.0,427.0,contrast only
+all text not measured before,"ibm, as shipped","alfa, as shipped",718,27,,,,,,,,385.0,546.0,contrast only
+all text not measured before,"ibm, as shipped","alfa, unknown rules removed",718,107,,,,,,,,385.0,110.0,contrast only
+all text not measured before,"ibm, as shipped","qualweb, as shipped",718,122,,,,,,,,385.0,66.0,contrast only
+all text not measured before,"hcs, as shipped","alfa, as shipped",718,20,,,,,,,,427.0,546.0,contrast only
+all text not measured before,"hcs, as shipped","alfa, unknown rules removed",718,86,,,,,,,,427.0,110.0,contrast only
+all text not measured before,"hcs, as shipped","qualweb, as shipped",718,109,,,,,,,,427.0,66.0,contrast only
+all text not measured before,"alfa, as shipped","alfa, unknown rules removed",718,54,,,,,,,,546.0,110.0,contrast only
+all text not measured before,"alfa, as shipped","qualweb, as shipped",718,58,,,,,,,,546.0,66.0,contrast only
+all text not measured before,"alfa, unknown rules removed","qualweb, as shipped",718,172,,,,,,,,110.0,66.0,contrast only
+all text measured before,axe,ibm,98,11,9.0,-0.02040816326530612,-0.09183673469387756,0.05102040816326531,7.0,5.0,0.7744140625,,,
+all text measured before,axe,hcs,98,11,11.0,0.0,-0.05102040816326531,0.05102040816326531,4.0,4.0,1.0,,,
+all text measured before,ibm,hcs,98,7,14.0,0.07142857142857142,0.01020408163265306,0.1326530612244898,2.0,9.0,0.0654296875,,,
+all text measured before,"axe, as shipped","ibm, as shipped",98,9,,,,,,,,28.0,53.0,contrast only
+all text measured before,"axe, as shipped","hcs, as shipped",98,9,,,,,,,,28.0,67.0,contrast only
+all text measured before,"axe, as shipped","alfa, as shipped",98,5,,,,,,,,28.0,74.0,contrast only
+all text measured before,"axe, as shipped","alfa, unknown rules removed",98,12,,,,,,,,28.0,15.0,contrast only
+all text measured before,"axe, as shipped","qualweb, as shipped",98,16,,,,,,,,28.0,7.0,contrast only
+all text measured before,"ibm, as shipped","hcs, as shipped",98,5,,,,,,,,53.0,67.0,contrast only
+all text measured before,"ibm, as shipped","alfa, as shipped",98,5,,,,,,,,53.0,74.0,contrast only
+all text measured before,"ibm, as shipped","alfa, unknown rules removed",98,14,,,,,,,,53.0,15.0,contrast only
+all text measured before,"ibm, as shipped","qualweb, as shipped",98,21,,,,,,,,53.0,7.0,contrast only
+all text measured before,"hcs, as shipped","alfa, as shipped",98,4,,,,,,,,67.0,74.0,contrast only
+all text measured before,"hcs, as shipped","alfa, unknown rules removed",98,7,,,,,,,,67.0,15.0,contrast only
+all text measured before,"hcs, as shipped","qualweb, as shipped",98,15,,,,,,,,67.0,7.0,contrast only
+all text measured before,"alfa, as shipped","alfa, unknown rules removed",98,10,,,,,,,,74.0,15.0,contrast only
+all text measured before,"alfa, as shipped","qualweb, as shipped",98,8,,,,,,,,74.0,7.0,contrast only
+all text measured before,"alfa, unknown rules removed","qualweb, as shipped",98,26,,,,,,,,15.0,7.0,contrast only

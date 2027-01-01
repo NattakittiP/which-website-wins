@@ -1,0 +1,45 @@
+notation,notation_in,true_outcome,true_ratio,computed_value,axe,ibm,hcs,axe_as_rgb,ibm_as_rgb,hcs_as_rgb
+"named or hex",text,F,2.8490,"rgb(153, 153, 153)",F,F,F:Fail,F,F,F:Fail
+"named or hex",text,P,12.6347,"rgb(51, 51, 51)",P,P,none,P,P,none
+"named or hex",background,F,2.1341,"rgb(85, 85, 85)",F,F,F:Fail,F,F,F:Fail
+"named or hex",background,P,13.7128,"rgb(34, 34, 34)",P,P,none,P,P,none
+"hsl()",text,F,2.8490,"rgb(153, 153, 153)",F,F,F:Fail,F,F,F:Fail
+"hsl()",text,P,12.6347,"rgb(51, 51, 51)",P,P,none,P,P,none
+"hsl()",background,F,2.1341,"rgb(85, 85, 85)",F,F,F:Fail,F,F,F:Fail
+"hsl()",background,P,13.7128,"rgb(34, 34, 34)",P,P,none,P,P,none
+"hwb()",text,F,2.8490,"rgb(153, 153, 153)",F,F,F:Fail,F,F,F:Fail
+"hwb()",text,P,12.6347,"rgb(51, 51, 51)",P,P,none,P,P,none
+"hwb()",background,F,2.1341,"rgb(85, 85, 85)",F,F,F:Fail,F,F,F:Fail
+"hwb()",background,P,13.7128,"rgb(34, 34, 34)",P,P,none,P,P,none
+"rgb(), alpha 0.99",text,F,2.8490,"rgba(153, 153, 153, 0.99)",F,F,U:Alpha,F,F,U:Alpha
+"rgb(), alpha 0.99",text,P,12.6347,"rgba(51, 51, 51, 0.99)",P,P,U:Alpha,P,P,U:Alpha
+"rgb(), alpha 0.99",background,F,2.1341,"rgba(85, 85, 85, 0.99)",F,F,U:Alpha,F,F,U:Alpha
+"rgb(), alpha 0.99",background,P,13.7128,"rgba(34, 34, 34, 0.99)",P,P,U:Alpha,P,P,U:Alpha
+"oklch()",text,F,2.8490,"oklch(0.682949 0.0000340852 none)",F,none,none,F,F,F:Fail
+"oklch()",text,P,12.6347,"oklch(0.32109 0.0000159743 none)",P,none,none,P,P,none
+"oklch()",background,F,2.1341,"oklch(0.44953 0.0000224214 none)",F,P,none,F,F,F:Fail
+"oklch()",background,P,13.7128,"oklch(0.251963 0.0000125793 none)",P,F,none,P,P,none
+"oklab()",text,F,2.8490,"oklab(0.682949 0.0000312328 0.0000136495)",F,none,none,F,F,F:Fail
+"oklab()",text,P,12.6347,"oklab(0.32109 0.0000146329 0.0000064075)",P,none,none,P,P,none
+"oklab()",background,F,2.1341,"oklab(0.44953 0.0000205487 0.0000089705)",F,P,none,F,F,F:Fail
+"oklab()",background,P,13.7128,"oklab(0.251963 0.0000115335 0.00000502169)",P,F,none,P,P,none
+"lch()",text,F,2.8490,"lch(63.2218 0.0128674 none)",F,none,none,F,F,F:Fail
+"lch()",text,P,12.6347,"lch(21.2463 0.00603068 none)",P,none,none,P,P,none
+"lch()",background,F,2.1341,"lch(36.1453 0.00846378 none)",F,P,none,F,F,F:Fail
+"lch()",background,P,13.7128,"lch(13.2276 0.00474684 none)",P,F,none,P,P,none
+"lab()",text,F,2.8490,"lab(63.2218 0.0128448 -0.000762939)",F,none,none,F,F,F:Fail
+"lab()",text,P,12.6347,"lab(21.2463 0.00602007 -0.000357628)",P,none,none,P,P,none
+"lab()",background,F,2.1341,"lab(36.1453 0.00844896 -0.000500679)",F,P,none,F,F,F:Fail
+"lab()",background,P,13.7128,"lab(13.2276 0.00473857 -0.000280142)",P,F,none,P,P,none
+"color(srgb)",text,F,2.8490,"color(srgb 0.6 0.6 0.6)",F,none,none,F,F,F:Fail
+"color(srgb)",text,P,12.6347,"color(srgb 0.2 0.2 0.2)",P,none,none,P,P,none
+"color(srgb)",background,F,2.1341,"color(srgb 0.333333 0.333333 0.333333)",F,P,none,F,F,F:Fail
+"color(srgb)",background,P,13.7128,"color(srgb 0.133333 0.133333 0.133333)",P,F,none,P,P,none
+"color-mix(in srgb)",text,F,2.8490,"color(srgb 0.6 0.6 0.6)",F,none,none,F,F,F:Fail
+"color-mix(in srgb)",text,P,12.6347,"color(srgb 0.2 0.2 0.2)",P,none,none,P,P,none
+"color-mix(in srgb)",background,F,2.1341,"color(srgb 0.333333 0.333333 0.333333)",F,P,none,F,F,F:Fail
+"color-mix(in srgb)",background,P,13.7128,"color(srgb 0.133333 0.133333 0.133333)",P,F,none,P,P,none
+"color-mix(in oklab)",text,F,2.8490,"oklab(0.682949 0.0000312328 0.0000136495)",F,none,none,F,F,F:Fail
+"color-mix(in oklab)",text,P,12.6347,"oklab(0.32109 0.0000146329 0.0000064075)",P,none,none,P,P,none
+"color-mix(in oklab)",background,F,2.1341,"oklab(0.44953 0.0000205487 0.0000089705)",F,P,none,F,F,F:Fail
+"color-mix(in oklab)",background,P,13.7128,"oklab(0.251963 0.0000115335 0.00000502169)",P,F,none,P,P,none

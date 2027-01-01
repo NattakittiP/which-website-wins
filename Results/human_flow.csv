@@ -1,0 +1,14 @@
+stratum,why,candidates
+A,limit cannot be reached on this background,1
+A,other elements with words inside the text,1
+A,picture changes,1
+A,used,25
+B,contrast differs from the census,1
+B,limit cannot be reached on this background,12
+B,other elements with words inside the text,2
+B,used,25
+C,contrast differs from the census,4
+C,no visible text,1
+C,used,25
+D,other elements with words inside the text,1
+D,used,25

@@ -1,0 +1,50 @@
+{
+ "battles_meeting_rule": 33,
+ "battle": "019f1c82-b8b3-7947-9497-8807d27840ed",
+ "category": "reference_based_design",
+ "model_a": "minimax-m3",
+ "model_b": "claude-sonnet-5-webdev",
+ "a": {
+  "ref_axe": 3,
+  "ref_ibm": 23,
+  "ref_hcs": 5,
+  "ref_elements": 473,
+  "ref_text": 145,
+  "density_axe": 0.6342494714587738,
+  "below": 6,
+  "axe_s": 3,
+  "axe_r": 3,
+  "ibm_s": 4,
+  "ibm_r": 6,
+  "hcs_s": 3,
+  "hcs_r": 6
+ },
+ "b": {
+  "ref_axe": 6,
+  "ref_ibm": 6,
+  "ref_hcs": 3,
+  "ref_elements": 510,
+  "ref_text": 89,
+  "density_axe": 1.1764705882352942,
+  "below": 20,
+  "axe_s": 6,
+  "axe_r": 6,
+  "ibm_s": 3,
+  "ibm_r": 19,
+  "hcs_s": 0,
+  "hcs_r": 16
+ },
+ "element": {
+  "site": "019f1c82-b8b3-7947-9497-8807d27840ed_a",
+  "uid": 0,
+  "tag": "DIV",
+  "px": 11.0,
+  "bold": false,
+  "threshold": 4.5,
+  "text_rgb": "[144, 161, 185]",
+  "background_rgb": "[255, 255, 255]",
+  "ratio": 2.6301410763976873,
+  "as_shipped": "F--",
+  "as_rgb": "FFF"
+ }
+}

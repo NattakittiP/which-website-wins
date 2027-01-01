@@ -1,0 +1,9 @@
+text,qualweb,as_rule,layered
+pass: opaque dark card,P,12.709740653700559,12.70973885365184
+pass on screen: card of 5% white over navy,F,1.2327811096766192,12.743028743034522
+pass on screen: card of 40% navy over navy,F,2.0716433181949627,14.48151151798333
+pass: card of 90% navy over navy,P,10.998321413216832,14.48151151798333
+pass: no card,P,14.481512429792756,14.48151151798333
+fail: light grey on white,F,1.6059285649300714,1.6059285649300714
+fail: light grey on 90% white over navy,F,1.6059285649300714,1.3133665369855907
+fail on screen: slate text on 5% white over navy,P,10.35474593913364,1.5171173881832123

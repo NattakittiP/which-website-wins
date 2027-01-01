@@ -1,0 +1,11 @@
+# Check by people: fixed on 2026-12-29 02:30:45 (UTC+07:00), before any rating. Replaces the set of 02:20, which asked 210 answers of each person.
+aa5216c80a27065a28159b8f8df9cbfa53e559da83248a752a6ee242e6bd342c *Human_Check/rate_text.html
+1584f7157ffd612b372fa720c9465b9ac631047dbe830286febd3c078a45b074 *Results/human_key.csv
+e79c54022a6a07b547c8cf941733b429dfe83a0cb6e172321a3d2d94adef2419 *Results/human_plan.csv
+019ed564805808740d0f1c0488edc9bf1db90e849b2932c736c7ba8d5e133603 *Results/human_candidates.csv
+3be8ad61c612f2e0c01a5167cc9ba6f52eb86714f72e3cc45e0d8ddbf11c8186 *Results/human_flow.csv
+93b87ba8f8fd85ae7624927d9fb210ecf05dfeac7c75470c391d022ff050b2f7 *Results/raw/human_crops.jsonl.gz
+24b08292fa122a698700070f929cec721d6a4172b7a13457ae1eb1efb55c1c38 *Code/37_human_check.py
+fabb6143c1034be172fbe56ffbb8ba6be28d83f2019ca6308b11bb4f05cb0234 *Code/38_human_crops.cjs
+cd4ab0fa39a0174fad694ac2303cb9e7a22941fdcc674da2134d2492cafb612d *Code/human_kit.html
+5f70064983cb485fc1b61112e5c9be0e79376594d3f3530af55b2d12679582fd *Results/frozen_designs/human_check_design.md

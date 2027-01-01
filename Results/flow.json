@@ -1,0 +1,15 @@
+{
+ "battles_planned": 853,
+ "sites_planned": 1706,
+ "sites_built": 1704,
+ "sites_audited": 1666,
+ "battles_valid": 820,
+ "prompts_valid": 777,
+ "sites_with_nonrgb_text": 1398,
+ "text_elements": 231011,
+ "nonrgb_text": 149215,
+ "norm_failed": 0,
+ "sites_with_script_errors": 4,
+ "dark_battles": 88,
+ "dark_reversed": 5
+}

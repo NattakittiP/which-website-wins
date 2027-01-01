@@ -1,0 +1,14 @@
+PASS pass454 expected 4.5422 got 4.5422 single | style sheet calculation 4.5422
+PASS fail448 expected 4.4781 got 4.4781 single | style sheet calculation 4.4781
+PASS small expected 4.5422 got 4.5422 single | style sheet calculation 4.5422
+PASS oklch expected 1.4724 got 1.4724 group | style sheet calculation 1.4718
+PASS opacity expected 3.9494 got 4.0041 group | style sheet calculation None
+PASS alpha expected 3.9494 got 4.0041 group | style sheet calculation 4.0041
+PASS layers expected 3.9494 got 3.9494 group | style sheet calculation 3.9494
+PASS image expected 3.9494 got 3.9494 group | style sheet calculation None
+PASS cliptext expected 4.4781 got 4.4781 single | style sheet calculation None
+PASS child expected 4.4781 got 4.4781 single | style sheet calculation 4.4781
+PASS child > b expected 21.0000 got 21.0000 group | style sheet calculation 21
+PASS below expected 4.4781 got 4.4781 single | style sheet calculation 4.4781
+PASS cover expected no visible glyph pixel got no visible glyph pixel single | style sheet calculation 4.4781
+PASS wrapper > p expected 21.0000 got 21.0000 single | style sheet calculation 21

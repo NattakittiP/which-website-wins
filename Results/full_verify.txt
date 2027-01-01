@@ -1,0 +1,8 @@
+main: 41 records left out, 816 battles; 174 of 174 values match
+DIFFERS ('IBM and HTML_CodeSniffer reverse more often once both read the colours', 'before') 132 133
+DIFFERS ('IBM and HTML_CodeSniffer reverse more often once both read the colours', 'only_after') 238 237.0
+holdout: 109 records left out, 1943 battles; 152 of 154 values match
+strict held-out sample:
+DIFFERS ('IBM and HTML_CodeSniffer reverse more often once both read the colours', 'before') 95 96
+DIFFERS ('IBM and HTML_CodeSniffer reverse more often once both read the colours', 'only_after') 185 184.0
+holdout: 109 records left out, 1388 battles; 152 of 154 values match

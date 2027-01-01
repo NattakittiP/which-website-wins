@@ -1,0 +1,10 @@
+battles,text_outside_rgb,n,first,second,before,after,change,lo,hi
+all text not measured before,none,48,axe,ibm,4,4,0.0,0.0,0.0
+all text not measured before,none,48,axe,hcs,2,1,-0.020833333333333332,-0.06976744186046512,0.0
+all text not measured before,none,48,ibm,hcs,6,5,-0.020833333333333332,-0.06976744186046512,0.0
+all text not measured before,less than half,98,axe,ibm,10,11,0.01020408163265306,-0.04081632653061224,0.06523789991796543
+all text not measured before,less than half,98,axe,hcs,11,12,0.01020408163265306,0.0,0.033707865168539325
+all text not measured before,less than half,98,ibm,hcs,13,16,0.030612244897959183,-0.010311963058419244,0.0784313725490196
+all text not measured before,half or more,572,axe,ibm,91,54,-0.06468531468531469,-0.0993072359992821,-0.030135222301162955
+all text not measured before,half or more,572,axe,hcs,97,85,-0.02097902097902098,-0.04844711168781238,0.007130762534319302
+all text not measured before,half or more,572,ibm,hcs,39,106,0.11713286713286714,0.08173828094833578,0.15371662016739734

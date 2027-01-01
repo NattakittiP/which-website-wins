@@ -1,0 +1,8 @@
+# Added to the held-out design on 2026-12-29 01:41:26 (UTC+07:00), while held-out websites were being built and before any of them was measured.
+75a2506c737583d9a21fdb7a2bf34d5246b92a3433bcf6de847d5388a1bdff7b *Results/holdout_strict.csv
+506e4189bf89f4e0686a2ce522f13071d8aaca3f8c7fab16c7371b69b473efed *Results/holdout_strict_new_models.csv
+251556e9c32941b75fc062aaec00cde4ab0fda3a2e182b6ba9a4e7fe56bea3df *Results/prompt_families.csv
+801e257f580bf363066d8d444fe3d0327022197eb740619bddde2397582ba269 *Results/leakage_same_source.csv
+a2c4baa6f7958b496e3bab5b2834360533e5d8b54a542d91cae68e2f85262067 *Code/34_leakage_audit.py
+60a1b21db740e1620a0805c044f15bab601ab1151bb5b37a97a71a10a4e34496 *Code/35_prompt_families.py
+52c102f7c237b5f52ea88e6ef9f7b207a3b48e5a262d2af4c951b443511dddf1 *Code/30_full_analyse.py

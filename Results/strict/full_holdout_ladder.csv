@@ -1,0 +1,37 @@
+battles,first,second,n,before,after,change,lo,hi,only_before,only_after,p,ties_first,ties_second,kind
+new prompts,axe,ibm,1388,221,142.0,-0.0569164265129683,-0.07804609763437893,-0.036124564808182456,144.0,65.0,4.7849098515957367e-08,,,
+new prompts,axe,hcs,1388,239,204.0,-0.02521613832853026,-0.044605119360235354,-0.007111494665970031,106.0,71.0,0.010397044402203221,,,
+new prompts,ibm,hcs,1388,96,239.0,0.10302593659942363,0.08250150703507837,0.12348480840097603,41.0,184.0,8.031628595238109e-23,,,
+new prompts,"axe, as shipped","ibm, as shipped",1388,155,,,,,,,,304.0,816.0,contrast only
+new prompts,"axe, as shipped","hcs, as shipped",1388,142,,,,,,,,304.0,875.0,contrast only
+new prompts,"axe, as shipped","alfa, as shipped",1388,102,,,,,,,,304.0,1086.0,contrast only
+new prompts,"axe, as shipped","alfa, unknown rules removed",1388,210,,,,,,,,304.0,186.0,contrast only
+new prompts,"axe, as shipped","qualweb, as shipped",1388,249,,,,,,,,304.0,131.0,contrast only
+new prompts,"ibm, as shipped","hcs, as shipped",1388,52,,,,,,,,816.0,875.0,contrast only
+new prompts,"ibm, as shipped","alfa, as shipped",1388,44,,,,,,,,816.0,1086.0,contrast only
+new prompts,"ibm, as shipped","alfa, unknown rules removed",1388,170,,,,,,,,816.0,186.0,contrast only
+new prompts,"ibm, as shipped","qualweb, as shipped",1388,202,,,,,,,,816.0,131.0,contrast only
+new prompts,"hcs, as shipped","alfa, as shipped",1388,54,,,,,,,,875.0,1086.0,contrast only
+new prompts,"hcs, as shipped","alfa, unknown rules removed",1388,153,,,,,,,,875.0,186.0,contrast only
+new prompts,"hcs, as shipped","qualweb, as shipped",1388,181,,,,,,,,875.0,131.0,contrast only
+new prompts,"alfa, as shipped","alfa, unknown rules removed",1388,100,,,,,,,,1086.0,186.0,contrast only
+new prompts,"alfa, as shipped","qualweb, as shipped",1388,113,,,,,,,,1086.0,131.0,contrast only
+new prompts,"alfa, unknown rules removed","qualweb, as shipped",1388,328,,,,,,,,186.0,131.0,contrast only
+all,axe,ibm,1388,221,142.0,-0.0569164265129683,-0.07804609763437893,-0.036124564808182456,144.0,65.0,4.7849098515957367e-08,,,
+all,axe,hcs,1388,239,204.0,-0.02521613832853026,-0.044605119360235354,-0.007111494665970031,106.0,71.0,0.010397044402203221,,,
+all,ibm,hcs,1388,96,239.0,0.10302593659942363,0.08250150703507837,0.12348480840097603,41.0,184.0,8.031628595238109e-23,,,
+all,"axe, as shipped","ibm, as shipped",1388,155,,,,,,,,304.0,816.0,contrast only
+all,"axe, as shipped","hcs, as shipped",1388,142,,,,,,,,304.0,875.0,contrast only
+all,"axe, as shipped","alfa, as shipped",1388,102,,,,,,,,304.0,1086.0,contrast only
+all,"axe, as shipped","alfa, unknown rules removed",1388,210,,,,,,,,304.0,186.0,contrast only
+all,"axe, as shipped","qualweb, as shipped",1388,249,,,,,,,,304.0,131.0,contrast only
+all,"ibm, as shipped","hcs, as shipped",1388,52,,,,,,,,816.0,875.0,contrast only
+all,"ibm, as shipped","alfa, as shipped",1388,44,,,,,,,,816.0,1086.0,contrast only
+all,"ibm, as shipped","alfa, unknown rules removed",1388,170,,,,,,,,816.0,186.0,contrast only
+all,"ibm, as shipped","qualweb, as shipped",1388,202,,,,,,,,816.0,131.0,contrast only
+all,"hcs, as shipped","alfa, as shipped",1388,54,,,,,,,,875.0,1086.0,contrast only
+all,"hcs, as shipped","alfa, unknown rules removed",1388,153,,,,,,,,875.0,186.0,contrast only
+all,"hcs, as shipped","qualweb, as shipped",1388,181,,,,,,,,875.0,131.0,contrast only
+all,"alfa, as shipped","alfa, unknown rules removed",1388,100,,,,,,,,1086.0,186.0,contrast only
+all,"alfa, as shipped","qualweb, as shipped",1388,113,,,,,,,,1086.0,131.0,contrast only
+all,"alfa, unknown rules removed","qualweb, as shipped",1388,328,,,,,,,,186.0,131.0,contrast only

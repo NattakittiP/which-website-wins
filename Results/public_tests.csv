@@ -1,0 +1,4 @@
+prediction,pages,more,fewer,same,total_as_shipped,total_as_rgb,total_again,p,tested,p_holm,supported
+E1 IBM reports more contrast failures once the colours are rgb(),50,22,3,25,903,1251,930.0,0.00015652179718017578,True,0.00015652179718017578,True
+E2 HTML_CodeSniffer reports more,50,17,0,33,800,1018,778.0,1.52587890625e-05,True,3.0517578125e-05,True
+E3 IBM finds a larger share of the text below the limit,42,19,0,23,431,722,431.0,3.814697265625e-06,True,1.1444091796875e-05,True

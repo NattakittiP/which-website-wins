@@ -1,0 +1,4 @@
+distance_from_the_limit,same_answer,repeats
+factor 1 to 1.25,7,15
+factor 1.25 to 1.5,5,7
+factor 1.5 and more,18,18

@@ -1,0 +1,30 @@
+set,battle,site,step,status,attempts,stalled,reason
+main,019f9945-0859-7616-844e-bb7d2443d996,019f9945-0859-7616-844e-bb7d2443d996_a,build,excluded,1,no,project-side tailwind code (@config/@plugin) is not executed
+main,019f9945-0859-7616-844e-bb7d2443d996,019f9945-0859-7616-844e-bb7d2443d996_b,build,excluded,1,no,project-side tailwind code (@config/@plugin) is not executed
+main,019f5f7b-9cac-7101-986b-4255130d00c6,019f5f7b-9cac-7101-986b-4255130d00c6_a,measurement,measured,1,yes,no record when the run stood still
+main,019f5f7b-9cac-7101-986b-4255130d00c6,019f5f7b-9cac-7101-986b-4255130d00c6_b,measurement,measured,1,yes,no record when the run stood still
+main,019f6b9d-08b5-74fb-a241-578cc38af1a2,019f6b9d-08b5-74fb-a241-578cc38af1a2_b,measurement,excluded,2,no,"cdpSession.send: Target page, context or browser has been closed"
+main,019f9517-ee19-7794-9e36-d9fa495b9b69,019f9517-ee19-7794-9e36-d9fa495b9b69_b,measurement,excluded,2,no,"cdpSession.send: Target page, context or browser has been closed"
+main,019fa4eb-ff03-7175-b94c-ba78d80821ee,019fa4eb-ff03-7175-b94c-ba78d80821ee_a,measurement,excluded,2,no,"cdpSession.send: Target page, context or browser has been closed Browser logs: <launching> Files\Google\Chrome\Application\chrome.exe --disable-field-trial-conf"
+main,019fafc5-69b6-7145-ba30-8195f050a035,019fafc5-69b6-7145-ba30-8195f050a035_a,measurement,measured,1,yes,no record when the run stood still
+holdout,019f1c2c-a484-7c6f-ba17-7d318c33f354,019f1c2c-a484-7c6f-ba17-7d318c33f354_a,build,excluded,1,no,"[vite:esbuild] Transform failed with 1 error: ERROR: Expected ""}"" but found ""$"" file:"
+holdout,019f1c2c-a484-7c6f-ba17-7d318c33f354,019f1c2c-a484-7c6f-ba17-7d318c33f354_b,build,excluded,1,no,"[vite:esbuild] Transform failed with 1 error: ERROR: Expected ""}"" but found ""$"" file:"
+holdout,019fb742-3397-7067-a053-532c0eeabc14,019fb742-3397-7067-a053-532c0eeabc14_b,build,excluded,1,no,"[vite:esbuild] Transform failed with 1 error: ERROR: Expected identifier but found "":"" file:"
+holdout,019f6c96-84ab-7c37-a2e8-f3f58cc5834b,019f6c96-84ab-7c37-a2e8-f3f58cc5834b_a,build,excluded,1,no,"[vite:esbuild] Transform failed with 1 error: ERROR: Expected "":"" but found "","" file:"
+holdout,019f8305-cadb-7af8-af5e-e1b9a7f0e022,019f8305-cadb-7af8-af5e-e1b9a7f0e022_a,build,excluded,1,no,"[vite:esbuild] Transform failed with 1 error: ERROR: Unexpected ""}"" file:"
+holdout,019f93c2-2c07-78a2-b05e-c852e3a6e776,019f93c2-2c07-78a2-b05e-c852e3a6e776_a,build,excluded,1,no,"[vite:esbuild] Transform failed with 1 error: ERROR: Expected identifier but found "":"" file:"
+holdout,019fa833-aab9-73d6-879b-001a1d80d0f8,019fa833-aab9-73d6-879b-001a1d80d0f8_a,build,excluded,1,no,"[vite:esbuild] Transform failed with 1 error: ERROR: Expected identifier but found "":"" file:"
+holdout,019f9ac9-4dab-7574-963e-7aeee331d0e7,019f9ac9-4dab-7574-963e-7aeee331d0e7_a,measurement,excluded,4,no,the worker process ran out of memory (Node heap)
+holdout,019f5069-5558-747c-8cc9-c04d8fe09537,019f5069-5558-747c-8cc9-c04d8fe09537_a,measurement,excluded,2,no,site timeout
+holdout,019f59dd-46c7-7728-9e06-b227fb0b7755,019f59dd-46c7-7728-9e06-b227fb0b7755_b,measurement,excluded,2,no,site timeout
+holdout,019f64f3-440c-7052-962a-27b107262b3e,019f64f3-440c-7052-962a-27b107262b3e_a,measurement,excluded,2,no,"cdpSession.send: Target page, context or browser has been closed"
+holdout,019f66f3-0a67-7caf-983c-10c5fcb4f57c,019f66f3-0a67-7caf-983c-10c5fcb4f57c_b,measurement,excluded,2,no,"cdpSession.send: Target page, context or browser has been closed"
+holdout,019f6975-2cc4-7a95-a48e-dc785fa7a7cb,019f6975-2cc4-7a95-a48e-dc785fa7a7cb_a,measurement,excluded,2,no,"cdpSession.send: Target page, context or browser has been closed"
+holdout,019f6e8b-1f39-7cad-9218-b00e8c6a0a66,019f6e8b-1f39-7cad-9218-b00e8c6a0a66_b,measurement,excluded,2,no,"cdpSession.send: Target page, context or browser has been closed Browser logs: <launching> Files\Google\Chrome\Application\chrome.exe --disable-field-trial-conf"
+holdout,019f83cc-e739-7a9c-92e9-76fca01b06e6,019f83cc-e739-7a9c-92e9-76fca01b06e6_a,measurement,excluded,2,no,"cdpSession.send: Target page, context or browser has been closed Browser logs: <launching> Files\Google\Chrome\Application\chrome.exe --disable-field-trial-conf"
+holdout,019f83cc-e739-7a9c-92e9-76fca01b06e6,019f83cc-e739-7a9c-92e9-76fca01b06e6_b,measurement,excluded,2,no,"cdpSession.send: Target page, context or browser has been closed Browser logs: <launching> Files\Google\Chrome\Application\chrome.exe --disable-field-trial-conf"
+holdout,019f9bb0-375c-7f73-8f7c-064363226ef7,019f9bb0-375c-7f73-8f7c-064363226ef7_a,measurement,excluded,2,no,"cdpSession.send: Target page, context or browser has been closed"
+holdout,019f9bb0-375c-7f73-8f7c-064363226ef7,019f9bb0-375c-7f73-8f7c-064363226ef7_b,measurement,excluded,2,no,"cdpSession.send: Target page, context or browser has been closed"
+holdout,019fa484-f1fc-7af9-b26b-73a3c1a10d02,019fa484-f1fc-7af9-b26b-73a3c1a10d02_b,measurement,excluded,2,no,"cdpSession.send: Target page, context or browser has been closed"
+holdout,019fb2aa-c4b6-7296-9a57-37a24a7e9b14,019fb2aa-c4b6-7296-9a57-37a24a7e9b14_b,measurement,excluded,2,no,"cdpSession.send: Target page, context or browser has been closed"
+holdout,019fb9fc-2ea7-759f-824a-5125593c2b45,019fb9fc-2ea7-759f-824a-5125593c2b45_b,measurement,excluded,2,no,site timeout
