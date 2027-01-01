@@ -20,7 +20,8 @@ STEPS = [  # script, arguments
     ("47_full_verify.py", *M, "Results", CENSUS), ("47_full_verify.py", *H, "Results"), ("47_full_verify.py", *S, "Results/strict"),
     ("48_shared_rates.py", HOLD, "Results/holdout_sample.csv", "Results"), ("50_qualweb_unsupported.py", "analyse", "Results", "Results/qualweb_sample.csv", RAW / "qualweb_trace.jsonl"),
     ("54_review_visible_text.py", "Results"), ("55_by_prompt_category.py", "Results"), ("56_category_recount.py",),
-    ("59_scope_checks.py", *M, "Results", CENSUS), ("59_scope_checks.py", *H, "Results"), ("60_scope_recount.py", *M, "Results", CENSUS), ("60_scope_recount.py", *H, "Results")]
+    ("59_scope_checks.py", *M, "Results", CENSUS), ("59_scope_checks.py", *H, "Results"), ("60_scope_recount.py", *M, "Results", CENSUS), ("60_scope_recount.py", *H, "Results"),
+    ("61_both_decide.py", "Results")]
 WITHHELD = {"human_repeats_by_distance.csv"}  # script 59 writes it from the single answers of the raters, which are not in this repository
 RECOUNT = {l for f in ("full_verify", "scope_recount_main", "scope_recount_holdout") for l in (ROOT / f"Results/{f}.txt").read_text(encoding="utf8").splitlines()}  # 47 and 60 end with an error for known values; every line must be a stored one
 NUMBER = re.compile(r"-?\d+(?:\.\d+)?(?:[eE][-+]?\d+)?")
@@ -38,7 +39,7 @@ def unpack():
         with gzip.open(src) as i, open(dst, "wb") as o: shutil.copyfileobj(i, o)
 
 def run(job):
-    n, (script, *args) = job; w = WORK / f"step{n:02}"; shutil.rmtree(w, ignore_errors=True); raw = script[:2] in ("55", "56")  # these two look for the records inside Results/
+    n, (script, *args) = job; w = WORK / f"step{n:02}"; shutil.rmtree(w, ignore_errors=True); raw = script[:2] in ("55", "56", "61")  # these look for the records inside Results/
     shutil.copytree(ROOT / "Code", w / "Code"); shutil.copytree(ROOT / "Results", w / "Results", ignore=None if raw else shutil.ignore_patterns("raw"))
     for f in w.rglob("*"):
         if f.is_file(): os.utime(f, (1e9, 1e9))
